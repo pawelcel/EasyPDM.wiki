@@ -29,7 +29,10 @@ repository (also available in Polish and German).
 - **Items** (`items` table) have one of four types: Folder, Part, Assembly, or Other
   file. Parts and Assemblies get a number from a single global sequence, a status
   (in progress → under review → released, plus cancelled), a revision letter, and an
-  owner/lock.
+  owner/lock. An Assembly's move to "under review"/"released" is additionally gated on the
+  status of its **direct** BOM children (`GET /api/items/{id}/status-precheck` reports what
+  is blocking; `PATCH .../status` enforces it and, with `promoteChildren`, moves the
+  children and the assembly in one transaction).
 - **Structure** is a separate table, `item_relations` (parent/child/quantity/position) —
   not a tree column on `items` — so the same Part/Assembly can be shared as a component
   across several assemblies and projects at once. A Part/Assembly can also exist with no
@@ -45,7 +48,14 @@ repository (also available in Polish and German).
   deleting or renaming a catalog entry never rewrites items that already reference it.
 - **Attachments** (`item_attachments`) are files attached to a Part/Assembly/File,
   separate from the tree structure — this is what CAD files, STEP/PDF exports, and
-  drawings are uploaded as.
+  drawings are uploaded as. `project_attachments` is the project-level counterpart, where
+  a nullable `role` column marks the quote and order-confirmation slots and leaves NULL
+  for ordinary files.
+- **Client verification** (`item_client_verifications` plus its own attachments table) is
+  keyed on the pair (item, project), not on the item alone — the same Part in two projects
+  is accepted by two different clients. A NULL `result` is not a third dictionary value but
+  literally "no verdict yet", i.e. in progress, and each entry stores the revision it
+  covered.
 - **History** — every item's detail panel shows a full chronological log: creation,
   status changes, revisions with comments, attachments added/removed, lock/release
   events.

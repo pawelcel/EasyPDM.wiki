@@ -21,6 +21,12 @@ No IT knowledge required:
    its data in) is already installed — if not, it points you to where to get it before
    continuing.
 
+Running the installer on a machine that already has an older EasyPDM **updates it in
+place** rather than installing a second copy beside it: it recognizes the existing
+install, keeps your data and reuses the stored database password without asking again.
+Installing an *older* version over a newer one is refused instead of silently
+downgrading the database.
+
 ## Linux
 
 Some comfort with a terminal is enough. Pick one:

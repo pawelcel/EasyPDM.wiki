@@ -23,13 +23,17 @@ Want to try it before installing anything? There's a public demo, database reset
 - **Search across the whole company database**, not just the current project.
 - **Item locking** — while you're working on something, no one else can overwrite your
   changes without your consent.
+- **Client verification** — a per-project record of what the client said about each
+  released item, with the confirming e-mail attached, so "did they actually accept it?"
+  stops being a question for someone's memory.
 - **Notifications** — a bell icon shows what needs your attention.
 
 ## Where to go next
 
 - **[Installation](Installation)** — Windows, Linux (Docker or native), and first login.
-- **[Using EasyPDM](Using-EasyPDM)** — projects, item kinds, statuses/revisions,
-  locking, BOM, search — the day-to-day browser workflow.
+- **[Using EasyPDM](Using-EasyPDM)** — projects, order documents, item kinds,
+  statuses/revisions, locking, BOM, client verification, search — the day-to-day browser
+  workflow.
 - **[CAD Integrations](CAD-Integrations)** — installing and using the SolidWorks,
   Inventor, and FreeCAD macros.
 - **[Technical Overview](Technical-Overview)** — architecture, data model, and API, for
