@@ -11,6 +11,12 @@ its own underneath). An Assembly can contain Parts and other Assemblies (BOM) �
 same component can be used in several assemblies and projects at once, so a change in
 one place is visible everywhere it's used.
 
+![A project's tree on the left — folders, assemblies, parts with their number, revision, lock and status icons — and the selected assembly on the right](images/using-assembly.png)
+
+New items come from **+ Item**: a folder, a part, an assembly, another file, or an item that already exists elsewhere. The dialog's title shows the project's documentation language, and typing a name suggests names already in use — picking one brings its translations along.
+
+![The Add item dialog: type, kind, and a name suggestion](images/using-add-item.png)
+
 An item can be **detached from the structure** (stays in the database, only disappears
 from that spot in the tree) or **deleted completely** (administrator only). Deleting an
 Assembly removes just that Assembly — its components stay, losing only that one BOM
@@ -41,6 +47,8 @@ client's contacts (either the client's own, or one belonging to the specific Nam
 project is linked to), with a button that shows their phone, e-mail and position without
 leaving the project.
 
+![A project's panel: properties, client and project lead, dates, main language and the languages of a multilingual project, quote and order confirmation](images/using-project.png)
+
 ## Parts and Assemblies — kinds and properties
 
 A Part has one of four kinds, each with a different set of fields:
@@ -69,6 +77,8 @@ drawing sheet. An item keeps the specification it was given even when the catalo
 later, and a refresh button next to a process offers the catalog's newer text while the
 item is in progress.
 
+![The Processes catalog: each process with its description and whether it applies to parts, assemblies or both](images/using-processes.png)
+
 ## Documentation in several languages
 
 The interface language (what *you* read) and the documentation language (what the
@@ -80,6 +90,8 @@ opens them — and every item shows its texts in its project's language. Typing 
 adding an item suggests names already in use, and picking one brings its translations
 along. The BOM CSV headers and drawing title block labels follow the project's main
 language too (see [Settings → Language](Settings#language)).
+
+![A process's translations: the default documentation language on top, any other language picked below](images/using-process-translations.png)
 
 ## Status and revisions
 
@@ -109,6 +121,12 @@ that is behind is named and left for you to handle separately, since it has a bi
 materials of its own, and a component that is **cancelled, locked by someone else, or in a
 project you can't access** is named with the reason and left untouched.
 
+![A released part at revision B: the status buttons, the revision comment with who opened it and when, and the properties locked outside "In progress"](images/using-released.png)
+
+Sending a released item back to work asks for a short comment on what changes in the new revision:
+
+![The status change dialog when a released item goes back to "In progress": the revision goes from B to C, with an optional comment](images/using-revision-dialog.png)
+
 ## Client verification
 
 Once a Part/Assembly is **released**, a "Client verification" button in the toolbar opens
@@ -129,6 +147,8 @@ Each entry also remembers which revision it covered, so after a new revision is 
 the old acceptance stays visible but is clearly marked as no longer covering what the item
 is now.
 
+![The client verification window: a new entry with a comment, an attachment and a result, and the history below — "Needs work", then "Verified" with the client's e-mail attached](images/using-client-verification.png)
+
 ## Who's editing — item locking
 
 The creator of a Part/Assembly immediately becomes its owner, and the item is locked —
@@ -146,6 +166,12 @@ variants: full (every occurrence listed separately) or aggregated (combined quan
 per component). The reverse view, **Used in**, shows every assembly (any depth, any
 project) that contains a given item.
 
+![An assembly's bill of materials: position, name, revision, quantity, material and processes, with both CSV exports](images/using-bom.png)
+
+Further down the panel come the item's attachments — each with its date, size and who uploaded it — the **Used in** list and the **History**:
+
+![A part's price with who entered it, its CAD file and other attachments with who uploaded them, where it is used, and its history](images/using-history.png)
+
 ## Materials, Manufacturers and Clients
 
 Company-wide catalogs (main menu tabs) you pick from instead of typing by hand: a
@@ -158,15 +184,23 @@ that client has several, to one specific Name 2, after which the project selecto
 "Project (Client, Name 2)". An administrator can make the catalogs read-only for
 everyone else (see [Settings → Users](Settings#users)).
 
+![The Materials catalog with groups and subgroups](images/using-materials.png)
+
+![A client: its projects, contact people and its own document tree](images/using-clients.png)
+
 ## Search and the whole database
 
 The **Whole database** tab searches all items regardless of project — by name, number,
 tags, kind. Filters can be saved for reuse.
 
+![Whole database: every item from every project, with filters by type, kind, manufacturer, client and tags](images/using-database.png)
+
 ## Downloadable documentation
 
 From a Project, Assembly, or Part you can download the complete set of attached files
 as a ZIP (choosing which file extensions to include).
+
+![Download documentation: pick which file types go into the ZIP](images/using-documentation.png)
 
 ## Notifications
 
@@ -174,6 +208,8 @@ A bell icon shows events needing your attention: items awaiting review, revision
 client verification result on something you created, project assignment changes, low disk
 space (administrators), and more — each type can be turned off individually in
 Settings → Notifications.
+
+![The notifications list under the bell icon](images/using-notifications.png)
 
 ## Accounts and access
 
