@@ -55,11 +55,15 @@ your CAD program and the version of EasyPDM your company runs.
   File storage), the list must include what the macros send — the page has a button that
   adds exactly those.
 
-## Drawing sheets (FreeCAD)
+## Drawing sheets
 
-EasyPDM comes with **A3, A2 and A1 landscape TechDraw sheets** — an ISO 5457 frame with
-grid references (numbers along the top and bottom, letters down the sides) and the same
-title block on each. The FreeCAD macros fill it in from EasyPDM:
+EasyPDM comes with **A3, A2 and A1 landscape sheets** — an ISO 5457 frame with grid
+references (numbers along the top and bottom, letters down the sides) and the same title
+block on each — for **FreeCAD** (TechDraw templates) and **SolidWorks** (sheet formats).
+
+### FreeCAD
+
+The FreeCAD macros fill the sheet in from EasyPDM:
 
 - **Upload** fills the sheet before it saves and sends the document, so the CAD file and
   the PDF in EasyPDM always carry the current title block. If the document has an ordinary
@@ -81,6 +85,23 @@ something to show. Labels follow the project's main language — see
 [Settings → Language](Settings#language) and [Settings → Company](Settings#company).
 
 ![The title block filled in from EasyPDM: a project in Polish with English and German translations](images/drawing-sheet-title-block.png)
+
+### SolidWorks
+
+1. Once: run the setup macro `EasyPDMSheetFormat.bas` on a new drawing with an empty sheet
+   format at A3, A2 or A1. It draws the same sheet and saves it as a sheet format (`.slddrt`)
+   and a drawing template (`.drwdot`) in `Documents\EasyPDM\SolidWorks`; add that folder under
+   Tools → Options → File Locations.
+2. Start drawings from the EasyPDM template. When you **upload a drawing**, the Upload macro
+   fills in the title block before it saves the drawing and exports its PDF — the same fields
+   as in FreeCAD, plus the processes table, the revision table and the logo. Uploading again
+   replaces them (they are the features "EasyPDM processes", "EasyPDM revisions" and "EasyPDM
+   logo" in the FeatureManager tree).
+3. Uploading a part or assembly never exports a PDF: the item's PDF is its drawing.
+
+Details are in the [SolidWorks macros README](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.SolidWorks/README.md#drawing-sheet-with-the-title-block).
+
+### Custom templates
 
 A custom template works too, as long as its fields use the same `pdm_*` names. Details are
 in the [FreeCAD macros README](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.FreeCad/README.md#drawing-sheet-with-the-title-block).
