@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Using EasyPDM](Using-EasyPDM)
 - [CAD Integrations](CAD-Integrations)
+- [Settings](Settings)
 - [Technical Overview](Technical-Overview)
 
 **Elsewhere**

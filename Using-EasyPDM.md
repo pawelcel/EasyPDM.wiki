@@ -47,14 +47,39 @@ A Part has one of four kinds, each with a different set of fields:
 
 | Kind | Additional fields |
 |---|---|
-| Manufactured | Material, Price, Additional notes |
+| Manufactured | Material, Processes, Price, Additional notes |
 | Purchased | Manufacturer, Series/Type, Subtype, Order number 1/2, Mass, Price, Additional notes |
 | Standard | Material, Norm, Additional notes |
 | Client-supplied | Client, Name 2, Additional notes |
 
 An Assembly has one of three kinds: Manufactured, Purchased (Manufacturer, Series/Type,
-Subtype), or Client-supplied (Client). Whatever the kind, it can also carry an optional
-Mass and any custom properties.
+Subtype), or Client-supplied (Client). Every Part and Assembly can also carry a Mass (the
+CAD macros fill it in together with the material) and any custom properties.
+
+![An item's panel: kind, name with its translations button, material, tags, mass and processes](images/item-panel.png)
+
+## Processes
+
+What is done to a part or assembly — laser cutting, bending, welding, hardening, painting —
+comes from the **Processes** catalog, each entry with a description and whether it applies
+to parts, assemblies or both. The same process can exist in several variants told apart by
+their description (hardening to 50 HRC, induction hardening). A manufactured part or
+assembly picks any number of them; they show up in the BOM, both CSV exports and the
+drawing sheet. An item keeps the specification it was given even when the catalog changes
+later, and a refresh button next to a process offers the catalog's newer text while the
+item is in progress.
+
+## Documentation in several languages
+
+The interface language (what *you* read) and the documentation language (what the
+*project's documents* are written in) are separate. Settings → Language holds the
+company's documentation languages; each project has a **main language** and can be
+**multilingual**, listing the other languages it carries. Process names and descriptions
+and item names then get translations — the translate button next to a name or a process
+opens them — and every item shows its texts in its project's language. Typing a name when
+adding an item suggests names already in use, and picking one brings its translations
+along. The BOM CSV headers and drawing title block labels follow the project's main
+language too (see [Settings → Language](Settings#language)).
 
 ## Status and revisions
 
@@ -66,7 +91,12 @@ locked and the item has no owner. Going back from "released" or "cancelled" to
 changed. An assembly with a cancelled item anywhere in its BOM can't itself become
 "released". An item's detail panel shows the full history: creation, every status
 change, every revision with its comment, every attachment added/removed, every
-lock/release.
+lock/release, and every change of its name, properties and tags with the value before
+and after. Next to each file, revision comment and price the panel names who uploaded,
+opened or entered it — by first and last name.
+
+Optionally, only an administrator may release items (see
+[Settings → Users](Settings#users)).
 
 An **Assembly can't get ahead of its own bill of materials**: it goes "under review" only
 once every component one level below it is at least under review, and "released" only
@@ -119,12 +149,14 @@ project) that contains a given item.
 ## Materials, Manufacturers and Clients
 
 Company-wide catalogs (main menu tabs) you pick from instead of typing by hand: a
-**Material** has a name and group/subgroup; a **Manufacturer** has contacts and a
+**Material** has a name and group/subgroup; a **Process** has a description and
+translations (see [Processes](#processes)); a **Manufacturer** has contacts and a
 Series/Type + Subtype list of what it supplies; a **Client** has a name, any number of
 second names/trade variants, its own contacts, and its own document tree (e.g. norms) —
 separate from project files. A Project can optionally be linked to a Client — and, when
 that client has several, to one specific Name 2, after which the project selector shows
-"Project (Client, Name 2)".
+"Project (Client, Name 2)". An administrator can make the catalogs read-only for
+everyone else (see [Settings → Users](Settings#users)).
 
 ## Search and the whole database
 
@@ -146,5 +178,7 @@ Settings → Notifications.
 ## Accounts and access
 
 Two roles: **administrator** (full access, all projects, account/server settings) and
-**user** (only assigned projects). Everyone manages their own interface language
-(Polish/English/German) and light/dark theme in Settings.
+**user** (only assigned projects). Every account has a first and last name — they go into
+the drawing title block. Everyone manages their own interface language
+(Polish/English/German), theme and notifications; the full list of options is on the
+[Settings](Settings) page.

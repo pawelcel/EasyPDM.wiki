@@ -66,7 +66,9 @@ semantics, numbering-sequence recovery, etc.) is in `TECHNICAL.md`'s "Data model
 
 ## Login and access
 
-Session-cookie auth (`pdm_session`, 30-day validity), PBKDF2 password hashing. Two
+Session-cookie auth (`pdm_session`, 30-day validity), PBKDF2 password hashing; the
+database keeps only a SHA-256 of each session token. CAD macros log in with their own
+revocable token (`POST /api/auth/macro-login`, also stored only as a hash). Two
 roles: **administrator** (full access, every project) and **user** (only projects
 they're assigned to via `project_users`). A fresh, empty database seeds a default
 `admin`/`admin` account on first startup — change the password immediately.
@@ -77,7 +79,9 @@ The REST API (`/api/*`) is grouped by resource: auth (including the browser-logi
 "ticket" exchange the CAD macros use to open an already-logged-in browser), projects,
 items/nodes (create, move, duplicate, delete, status, lock/release), relations/BOM,
 attachments and documentation download, materials/manufacturers/clients catalogs, users,
-notifications, and system settings (numbering, storage, backups, logs). The full,
+notifications, processes, documentation languages and document labels, the drawing title
+block data (`GET /api/items/{id}/title-block`), and system settings (numbering, storage,
+allowed file types, backups, logs, company profile). The full,
 authoritative endpoint table is in `TECHNICAL.md`.
 
 ## Deployment paths
@@ -99,6 +103,7 @@ push/PR, Windows/Linux installer builds that actually install and smoke-test the
 on a clean runner, Docker image publishing (`:edge` on every push to `main`, `:latest`
 + `:vX.Y.Z` on a version tag), and `create-release-draft.yml`, which on a version tag
 checks that the version numbers in the repo match the tag, builds both installers,
-attaches the Inventor/FreeCAD macro files (named with the release version), extracts
+attaches the Inventor/FreeCAD macro files and the FreeCAD drawing sheet templates (named
+with the release version), extracts
 release notes from the matching `CHANGELOG.md` section, and opens a **draft** GitHub
 Release — publishing is always a deliberate, manual last step.

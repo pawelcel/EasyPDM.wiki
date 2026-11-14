@@ -18,11 +18,18 @@ Want to try it before installing anything? There's a public demo, database reset
   and which revision is current.
 - **Instant bill of materials** — an assembly shows its own components with quantities,
   material, manufacturer, order numbers — ready to export to CSV.
-- **Shared catalogs** — materials, manufacturers, and clients, picked from a list
-  instead of retyped by hand every time.
+- **Shared catalogs** — materials, processes, manufacturers, and clients, picked from a
+  list instead of retyped by hand every time.
+- **Documentation in several languages** — a project can be multilingual: item names and
+  processes carry translations, and documents follow the project's main language.
+- **Drawing sheets filled in for you** — in FreeCAD the macros fill a TechDraw sheet's
+  title block (drawn by, approved by, name with translations, revision, material,
+  processes, revision table, company logo) straight from EasyPDM.
 - **Search across the whole company database**, not just the current project.
 - **Item locking** — while you're working on something, no one else can overwrite your
   changes without your consent.
+- **Who did what, in plain sight** — every file, revision, price and property change
+  shows the first and last name of the person behind it.
 - **Client verification** — a per-project record of what the client said about each
   released item, with the confirming e-mail attached, so "did they actually accept it?"
   stops being a question for someone's memory.
@@ -35,7 +42,8 @@ Want to try it before installing anything? There's a public demo, database reset
   statuses/revisions, locking, BOM, client verification, search — the day-to-day browser
   workflow.
 - **[CAD Integrations](CAD-Integrations)** — installing and using the SolidWorks,
-  Inventor, and FreeCAD macros.
+  Inventor, and FreeCAD macros, and the FreeCAD drawing sheets.
+- **[Settings](Settings)** — every option under the gear icon, with screenshots.
 - **[Technical Overview](Technical-Overview)** — architecture, data model, and API, for
   administrators and developers.
 

@@ -47,5 +47,40 @@ your CAD program and the version of EasyPDM your company runs.
   the upload can actually go through (e.g. after you've agreed to a new revision, or
   confirmed the item isn't locked) — so you're never asked to export something for an
   upload that then gets blocked or declined.
-- **Login** is shared across all three macros and the browser app: log in once from any
-  of them, and the session (valid 30 days) is reused everywhere.
+- **Login** is shared across all three macros: each macro login gets its own token,
+  separate from the browser and valid for a year, listed under Settings → Users with when
+  it was last used and revocable one by one. Opening the browser from a macro logs the
+  browser in too.
+- **Allowed file types**: if an administrator limits the accepted file types (Settings →
+  File storage), the list must include what the macros send — the page has a button that
+  adds exactly those.
+
+## Drawing sheets (FreeCAD)
+
+EasyPDM comes with **A3, A2 and A1 landscape TechDraw sheets** — an ISO 5457 frame with
+grid references (numbers along the top and bottom, letters down the sides) and the same
+title block on each. The FreeCAD macros fill it in from EasyPDM:
+
+- **Upload** fills the sheet before it saves and sends the document, so the CAD file and
+  the PDF in EasyPDM always carry the current title block. If the document has an ordinary
+  TechDraw page instead, Upload asks whether to put the EasyPDM sheet on it (its views stay)
+  — on every upload, until the page has it. A document without a drawing page is left alone.
+- **Download** refreshes the sheet after opening the file. A released item cannot be
+  uploaded again, so this is how "approved by" reaches a drawing sent before release.
+- To start a drawing with the sheet, insert one of the templates (attached to every release
+  as `EasyPDM_FreeCad_A3_Landscape_v….svg` and its A2/A1 siblings) via TechDraw → Insert
+  page using template; the next upload fills it in.
+
+What the title block shows: **drawn by** (whoever last sent the item for review) and
+**approved by** (whoever released it), each with the date and only for the current
+revision; the item's **name** with its translations in a multilingual project; drawing
+number, revision, material, mass, company name and logo, scale and sheet number. Above it,
+a **processes table** grows upward and wraps long descriptions; in the top-right corner a
+**revision table** lists revisions from B on. Either table appears only when there is
+something to show. Labels follow the project's main language — see
+[Settings → Language](Settings#language) and [Settings → Company](Settings#company).
+
+![The title block filled in from EasyPDM: a project in Polish with English and German translations](images/drawing-sheet-title-block.png)
+
+A custom template works too, as long as its fields use the same `pdm_*` names. Details are
+in the [FreeCAD macros README](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.FreeCad/README.md#drawing-sheet-with-the-title-block).
