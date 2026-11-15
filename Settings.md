@@ -52,8 +52,10 @@ server refuses the change from a CAD macro too. Items already released stay rele
 Clients are changed only by an administrator; everyone else still browses them and picks
 from them when describing items.
 
-**Logged-in CAD macros.** Every macro login (FreeCAD, SolidWorks, Inventor) gets its own
-token, separate from the browser, valid for a year. The list shows which macro, whose it
+**Logged-in CAD macros.** Every macro login (FreeCAD, SolidWorks, Inventor, the EasyPDM
+add-ons and companion — also those signed in through the browser, see
+[CAD Integrations](CAD-Integrations#logging-in-through-the-browser)) gets its own token,
+separate from the browser, valid for a year. The list shows which macro, whose it
 is, when it was last used and when it logged in. The bin signs out only that macro — it
 asks for the password at its next operation. Changing a user's password signs out all of
 their macros.

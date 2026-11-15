@@ -3,9 +3,9 @@
 EasyPDM is where your Parts and Assemblies get one, shared order for the whole team:
 every item has its own number, revision, status and change history, and assemblies get
 a ready-made bill of materials (BOM). No more `bracket_v3_FINAL_FOR_REAL.SLDPRT` on a
-shared drive and the question "which version is the current one?". Macros for
-**SolidWorks**, **Autodesk Inventor**, and **FreeCAD** send and fetch files straight
-from within the CAD program — everything else (the browser app, material/manufacturer
+shared drive and the question "which version is the current one?". Macros, menus and a
+plugin for **SolidWorks**, **Autodesk Inventor**, **FreeCAD** and **SolidCraft** send and
+fetch files straight from within the CAD program — everything else (the browser app, material/manufacturer
 catalogs, BOM) works the same regardless of what you design in.
 
 Want to try it before installing anything? There's a public demo, database reset daily:
@@ -22,9 +22,10 @@ Want to try it before installing anything? There's a public demo, database reset
   list instead of retyped by hand every time.
 - **Documentation in several languages** — a project can be multilingual: item names and
   processes carry translations, and documents follow the project's main language.
-- **Drawing sheets filled in for you** — in FreeCAD the macros fill a TechDraw sheet's
-  title block (drawn by, approved by, name with translations, revision, material,
-  processes, revision table, company logo) straight from EasyPDM.
+- **Drawing sheets filled in for you** — in FreeCAD and SolidWorks the title block (name
+  with translations, revision, material, processes, revision table, company logo) is filled
+  in straight from EasyPDM, and who drew and who approved the drawing are written into its
+  PDF when it goes to review and when it is released.
 - **Search across the whole company database**, not just the current project.
 - **Item locking** — while you're working on something, no one else can overwrite your
   changes without your consent.
@@ -42,7 +43,7 @@ Want to try it before installing anything? There's a public demo, database reset
   statuses/revisions, locking, BOM, client verification, search — the day-to-day browser
   workflow.
 - **[CAD Integrations](CAD-Integrations)** — installing and using the SolidWorks,
-  Inventor, and FreeCAD macros, and the FreeCAD drawing sheets.
+  Inventor, FreeCAD and SolidCraft integrations, the EasyPDM menus and the drawing sheets.
 - **[Settings](Settings)** — every option under the gear icon, with screenshots.
 - **[Technical Overview](Technical-Overview)** — architecture, data model, and API, for
   administrators and developers.
