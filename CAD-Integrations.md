@@ -31,15 +31,15 @@ exact behavior, and anything version-specific worth knowing:
 - **[Autodesk Inventor](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.Inventor/README.md)**
   — live-tested on Inventor 2027.1; see its "Known risks" section for two Inventor-specific
   COM automation quirks worth knowing if you ever need to touch the macro's source.
-- **[FreeCAD](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.FreeCad/README.md)**
-  — live-tested on FreeCAD 1.1 with its native Assembly workbench; as an add-on (an EasyPDM
-  menu) or as macros.
+- **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD)** — an add-on with an EasyPDM workbench, in its own repository;
+  live-tested on FreeCAD 1.1 with its native Assembly workbench.
 - **[SolidCraft](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.SolidCraft/README.md)**
   — a plugin plus the EasyPDM companion program, see [SolidCraft](#solidcraft).
 
-Everything is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
-the macros (`.bas` / `.FCMacro`, and the SolidWorks `.swp` compiled by hand), the FreeCAD
-add-on, the SolidWorks add-in, the companion for Windows and Linux and the drawing sheets —
+The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
+Everything else is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
+the SolidWorks and Inventor macros (`.bas`, and the SolidWorks `.swp` compiled by hand), the
+SolidWorks add-in and sheet formats, and the companion for Windows and Linux —
 download the ones matching your CAD program and the version of EasyPDM your company runs.
 
 ## The EasyPDM menu
@@ -107,9 +107,9 @@ The FreeCAD macros fill the sheet in from EasyPDM:
   every upload, until the page has it. A document without a drawing page is left alone.
 - **Download** refreshes the sheet after opening the file, so the CAD file shows the current
   people and dates too.
-- To start a drawing with the sheet, insert one of the templates (attached to every release
-  as `EasyPDM_FreeCad_A3_Landscape_v….svg` and its A2/A1 siblings) via TechDraw → Insert
-  page using template; the next upload fills it in.
+- To start a drawing with the sheet, insert one of the templates (in the add-on's
+  `freecad/EasyPDM/templates/` folder, `EasyPDM_A3_Landscape.svg` and its A2/A1 siblings) via
+  TechDraw → Insert page using template; the next upload fills it in.
 
 What the title block shows: **drawn by** (whoever last sent the item for review) and
 **approved by** (whoever released it), each with the date and only for the current
@@ -152,7 +152,7 @@ other PDF is left as it is.
 ### Custom templates
 
 A custom template works too, as long as its fields use the same `pdm_*` names. Details are
-in the [FreeCAD macros README](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.FreeCad/README.md#drawing-sheet-with-the-title-block).
+in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD/blob/main/docs/README.md#drawing-sheet-with-the-title-block).
 
 ## SolidCraft
 

@@ -21,10 +21,10 @@ repository (also available in Polish and German).
   application against a real PostgreSQL instance (a separate schema, reset before every
   test class).
 - **CAD integrations** — `EasyPDM.SolidWorks/`, `EasyPDM.Inventor/` (VBA macros; the
-  SolidWorks `Addin/` is a .NET Framework COM add-in that runs them), `EasyPDM.FreeCad/`
-  (Python macros, and the folder is also a FreeCAD add-on), `EasyPDM.SolidCraft/` (a
+  SolidWorks `Addin/` is a .NET Framework COM add-in that runs them), `EasyPDM.SolidCraft/` (a
   WebAssembly plugin) with `EasyPDM.Companion/` (.NET, does the network part SolidCraft
-  plugins cannot) — all talk to the same REST API a browser session uses. See
+  plugins cannot), and the FreeCAD add-on in its own repository,
+  [pawelcel/EasyPDM-FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD) — all talk to the same REST API a browser session uses. See
   [CAD Integrations](CAD-Integrations).
 
 ## Data model, in brief
@@ -106,8 +106,8 @@ push/PR, Windows/Linux installer builds that actually install and smoke-test the
 on a clean runner, Docker image publishing (`:edge` on every push to `main`, `:latest`
 + `:vX.Y.Z` on a version tag), and `create-release-draft.yml`, which on a version tag
 checks that the version numbers in the repo match the tag, builds both installers,
-attaches the Inventor/FreeCAD macro files, the FreeCAD add-on, the SolidWorks add-in and
-sheet formats, the companion for Windows and Linux with the SolidCraft plugin, and the FreeCAD
-drawing sheet templates (named with the release version), extracts
+attaches the Inventor macro files, the SolidWorks add-in and sheet formats, and the companion
+for Windows and Linux with the SolidCraft plugin (named with the release version), extracts
 release notes from the matching `CHANGELOG.md` section, and opens a **draft** GitHub
-Release — publishing is always a deliberate, manual last step.
+Release — publishing is always a deliberate, manual last step. The FreeCAD add-on has its own
+check and release workflows in its repository.
