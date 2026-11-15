@@ -46,8 +46,10 @@ download the ones matching your CAD program and the version of EasyPDM your comp
 
 - **FreeCAD** — add `https://github.com/pawelcel/EasyPDM-FreeCAD` under Edit → Preferences →
   Addon Manager → Custom repositories and install **EasyPDM** from Tools → Addon manager (or
-  unpack `EasyPDM_FreeCad_Addon_vX.zip` into FreeCAD's `Mod` folder), then restart: every workbench gets an **EasyPDM** menu with Upload, Download, Log in… and
-  Log out (texts in FreeCAD's language). Upload and Download are the macros themselves,
+  unpack `EasyPDM_FreeCad_Addon_vX.zip` into FreeCAD's `Mod` folder), then restart: the
+  **EasyPDM** workbench has a menu and a toolbar with Upload, Download, Log in… and Log out
+  (texts in FreeCAD's language). Ticking **EasyPDM menu in every workbench** in its menu shows
+  the same menu in every other workbench too. Upload and Download are the macros themselves,
   carried inside the add-on.
 - **SolidWorks** — the add-in (`EasyPDM_SolidWorks_Addin_vX.zip`, installed with
   `install.cmd` as administrator, the compiled `.swp` macros beside it) adds an **EasyPDM**
