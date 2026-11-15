@@ -181,6 +181,12 @@ Then, in the File menu:
   `Documents/EasyPDM/designs` and opens in SolidCraft.
 - **EasyPDM: Log in / Log out**.
 
+**Assemblies**: when a design links other designs (Insert Design), Upload sends each of them
+first as an item of its own — new ones are created or picked in the browser as components,
+released ones are used as they are — then the assembly, with SolidCraft's quantities as its
+BOM. Download brings the assembly and its linked designs into one folder, and the links work.
+Components living inside one design are not split into items.
+
 Not there yet: SolidCraft has no drawing workspace, so there is no title block or drawing PDF
-for it; and an assembly's linked designs are not yet sent as items of their own with a BOM.
+for it.
 
