@@ -39,8 +39,8 @@ exact behavior, and anything version-specific worth knowing:
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
 Everything else is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
-the SolidWorks and Inventor macros (`.bas`, and the SolidWorks `.swp` compiled by hand), the
-SolidWorks add-in, and the companion for Windows and Linux —
+the SolidWorks and Inventor macros (`.bas`, and the SolidWorks `.swp` compiled by hand) and the
+companion for Windows and Linux —
 download the ones matching your CAD program and the version of EasyPDM your company runs.
 
 ## The EasyPDM menu
@@ -55,12 +55,11 @@ download the ones matching your CAD program and the version of EasyPDM your comp
 
   ![The EasyPDM workbench in FreeCAD: its menu, its toolbar and the document panel](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-FreeCAD/images/workbench.png)
 
-- **SolidWorks** — *for testing in 0.9:* the add-in (`EasyPDM_SolidWorks_Addin_vX.zip`, installed with
-  `install.cmd` as administrator, the compiled `.swp` macros beside it) adds an **EasyPDM**
-  menu and toolbar that run the macros. Without it, the same four commands can be put on
-  toolbar buttons from the macros (Tools → Customize → Commands → Macro); the
+- **SolidWorks** — Upload, Download, Log in and Log out go on toolbar buttons from the macros
+  (Tools → Customize → Commands → Macro); the
   [README](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.SolidWorks/README.md#an-easypdm-toolbar)
-  lists which procedure goes on which button.
+  lists which procedure goes on which button. An add-in with its own EasyPDM menu is in the
+  repository but not released yet: it has not run on a live SolidWorks.
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
 - **SolidCraft** — Plugins → EasyPDM → Upload / Download / Log in / Log out (SolidCraft 0.43 or

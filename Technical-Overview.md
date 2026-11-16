@@ -106,7 +106,7 @@ push/PR, Windows/Linux installer builds that actually install and smoke-test the
 on a clean runner, Docker image publishing (`:edge` on every push to `main`, `:latest`
 + `:vX.Y.Z` on a version tag), and `create-release-draft.yml`, which on a version tag
 checks that the version numbers in the repo match the tag, builds both installers,
-attaches the Inventor macro files, the SolidWorks add-in and the companion
+attaches the Inventor macro files and the companion
 for Windows and Linux with the SolidCraft plugin (named with the release version), extracts
 release notes from the matching `CHANGELOG.md` section, and opens a **draft** GitHub
 Release — publishing is always a deliberate, manual last step. The FreeCAD add-on has its own
