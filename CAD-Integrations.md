@@ -35,7 +35,7 @@ exact behavior, and anything version-specific worth knowing:
   with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
 - **[SolidCraft](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.SolidCraft/README.md)**
-  — a plugin plus the EasyPDM companion program, SolidCraft 0.43 or later, see [SolidCraft](#solidcraft).
+  — a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step](SolidCraft).
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
 Everything else is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
@@ -63,7 +63,7 @@ download the ones matching your CAD program and the version of EasyPDM your comp
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
 - **SolidCraft** — Plugins → EasyPDM → Upload / Download / Log in / Log out (SolidCraft 0.43 or
-  later), see [SolidCraft](#solidcraft).
+  later), see [SolidCraft](SolidCraft).
 
 ### Logging in through the browser
 
@@ -184,57 +184,11 @@ in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD/blob
 
 ## SolidCraft
 
-SolidCraft plugins have no network access, so the integration has two parts: the **EasyPDM
-plugin**, whose menu entries leave each action as a request in an outbox folder in Documents,
-and the **EasyPDM companion**, a small program on the same computer that does the talking to
-the server — exactly the way the FreeCAD and SolidWorks integrations do. It needs **SolidCraft
-0.43** or later: Upload saves and exports through SolidCraft's file commands, and only 0.43's
-install dialog can grant a plugin those.
+SolidCraft (0.43 or later) gets **Plugins → EasyPDM → Upload / Download / Log in / Log out**, also
+as buttons on the ribbon, through a plugin and the **EasyPDM SolidCraft companion**, a small
+program beside SolidCraft that does the talking to the server (SolidCraft plugins have no network
+access). Installing it, step by step with screenshots: **[SolidCraft](SolidCraft)**.
 
-Setting it up, once per computer (from `EasyPDM_Companion_…_vX.zip` in the release, which holds
-the plugin too):
-
-1. `easypdm-companion login --server http://your-server:port` — allow the sign-in in the
-   browser.
-2. `easypdm-companion setup-solidcraft` — prepares the plugin for this computer as
-   `Documents/EasyPDM/easypdm-solidcraft.zip`.
-3. In SolidCraft: Plugins → **Install plugin…**, pick that file, and in the install dialog allow
-   **Reading and writing files** and choose the `Documents/EasyPDM/outbox` folder for
-   “outbox”. It then shows under Preferences → Plugins:
-
-   ![SolidCraft Preferences → Plugins with the EasyPDM plugin installed and turned on](images/solidcraft-plugin-installed.png)
-
-4. `easypdm-companion autostart` — the companion starts in the background whenever you log
-   in and reports each outcome as a desktop notification. (Or keep `easypdm-companion watch`
-   running in a terminal to see what it does.)
-5. For downloads to open in SolidCraft: Preferences → Assistant → *Agents through MCP* →
-   **Let AI agents connect**.
-
-   ![SolidCraft Preferences → Assistant, Let AI agents connect turned on](images/solidcraft-let-agents-connect.png)
-
-Then, under **Plugins → EasyPDM** — and as buttons in the **Plugins** group of the Model ribbon:
-
-![SolidCraft's Plugins menu with EasyPDM's Upload, Download, Log in and Log out, and the same as buttons on the ribbon](images/solidcraft-plugins-menu.png)
-
-- **Upload** — the item of a new design is created or picked in the browser (an assembly is
-  proposed as an Assembly); after that the design remembers its item, and SolidCraft's part
-  number and revision show the EasyPDM record name and revision. The design goes up as
-  `<record name>.<revision>.sc` with a STEP, a preview with a transparent background and the
-  mass. A released item gets a new revision only with a comment (the Comment field of the
-  Upload form).
-- **Download** — pick the item in the browser; its current design lands in
-  `Documents/EasyPDM/designs` and opens in SolidCraft.
-- **Log in / Log out**.
-
-Both show in the browser's transfer panel file by file, and the companion brings the browser
-window to the front when it hands a request to an EasyPDM tab that is already open.
-
-**Assemblies**: when a design links other designs (Insert Design), Upload sends each of them
-first as an item of its own — new ones are created or picked in the browser as components,
-released ones are used as they are — then the assembly, with SolidCraft's quantities as its
-BOM. Download brings the assembly and its linked designs into one folder, and the links work.
-Components living inside one design are not split into items.
-
-Not there yet: SolidCraft has no drawing workspace, so there is no title block or drawing PDF
+![SolidCraft's Plugins menu with EasyPDM's commands, and the same as buttons on the ribbon](images/solidcraft-plugins-menu.png)
 for it.
 

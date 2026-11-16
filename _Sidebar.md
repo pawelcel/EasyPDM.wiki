@@ -5,6 +5,7 @@
 - [Using EasyPDM](Using-EasyPDM)
 - [CAD Integrations](CAD-Integrations)
   - [Where the drawing sheets are](CAD-Integrations#where-the-sheets-are)
+  - [SolidCraft, step by step](SolidCraft)
 - [Settings](Settings)
 - [Technical Overview](Technical-Overview)
 
