@@ -40,7 +40,7 @@ exact behavior, and anything version-specific worth knowing:
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
 Everything else is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
 the SolidWorks and Inventor macros (`.bas`, and the SolidWorks `.swp` compiled by hand), the
-SolidWorks add-in and sheet formats, and the companion for Windows and Linux —
+SolidWorks add-in, and the companion for Windows and Linux —
 download the ones matching your CAD program and the version of EasyPDM your company runs.
 
 ## The EasyPDM menu
@@ -132,7 +132,8 @@ something to show. Labels follow the project's main language — see
 ### SolidWorks
 
 1. Once: take the ready sheet formats (`.slddrt`) and drawing templates (`.drwdot`) for A3,
-   A2 and A1 from the release, put them in a folder and add it under Tools → Options → File
+   A2 and A1 from [`EasyPDM.SolidWorks/templates`](https://github.com/pawelcel/EasyPDM/tree/main/EasyPDM.SolidWorks/templates) (at the tag of the version your server
+   runs; the release notes link it), put them in a folder and add it under Tools → Options → File
    Locations. (The setup macro `EasyPDMSheetFormat.bas` builds the same files on a new drawing
    with an empty sheet format, if you ever need them rebuilt.)
 2. Start drawings from the EasyPDM template. When you **upload a drawing**, the Upload macro
@@ -179,14 +180,21 @@ the plugin too):
    `Documents/EasyPDM/easypdm-solidcraft.zip`.
 3. In SolidCraft: Plugins → **Install plugin…**, pick that file, and in the install dialog allow
    **Reading and writing files** and choose the `Documents/EasyPDM/outbox` folder for
-   “outbox”.
+   “outbox”. It then shows under Preferences → Plugins:
+
+   ![SolidCraft Preferences → Plugins with the EasyPDM plugin installed and turned on](images/solidcraft-plugin-installed.png)
+
 4. `easypdm-companion autostart` — the companion starts in the background whenever you log
    in and reports each outcome as a desktop notification. (Or keep `easypdm-companion watch`
    running in a terminal to see what it does.)
 5. For downloads to open in SolidCraft: Preferences → Assistant → *Agents through MCP* →
    **Let AI agents connect**.
 
-Then, under **Plugins → EasyPDM**:
+   ![SolidCraft Preferences → Assistant, Let AI agents connect turned on](images/solidcraft-let-agents-connect.png)
+
+Then, under **Plugins → EasyPDM** — and as buttons in the **Plugins** group of the Model ribbon:
+
+![SolidCraft's Plugins menu with EasyPDM's Upload, Download, Log in and Log out, and the same as buttons on the ribbon](images/solidcraft-plugins-menu.png)
 
 - **Upload** — the item of a new design is created or picked in the browser (an assembly is
   proposed as an Assembly); after that the design remembers its item, and SolidCraft's part
