@@ -31,10 +31,11 @@ exact behavior, and anything version-specific worth knowing:
 - **[Autodesk Inventor](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.Inventor/README.md)**
   — live-tested on Inventor 2027.1; see its "Known risks" section for two Inventor-specific
   COM automation quirks worth knowing if you ever need to touch the macro's source.
-- **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD)** — an add-on with an EasyPDM workbench, in its own repository;
+- **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD)** — an add-on with an EasyPDM workbench, in its own repository,
+  with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
 - **[SolidCraft](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.SolidCraft/README.md)**
-  — a plugin plus the EasyPDM companion program, see [SolidCraft](#solidcraft).
+  — a plugin plus the EasyPDM companion program, SolidCraft 0.43 or later, see [SolidCraft](#solidcraft).
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
 Everything else is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
@@ -44,14 +45,17 @@ download the ones matching your CAD program and the version of EasyPDM your comp
 
 ## The EasyPDM menu
 
-- **FreeCAD** — add `https://github.com/pawelcel/EasyPDM-FreeCAD` under Edit → Preferences →
-  Addon Manager → Custom repositories and install **EasyPDM** from Tools → Addon manager (or
-  unpack `EasyPDM_FreeCad_Addon_vX.zip` into FreeCAD's `Mod` folder), then restart: the
-  **EasyPDM** workbench has a menu and a toolbar with Upload, Download, Log in… and Log out
-  (texts in FreeCAD's language). Ticking **EasyPDM menu in every workbench** in its menu shows
-  the same menu in every other workbench too. Upload and Download are the macros themselves,
-  carried inside the add-on.
-- **SolidWorks** — the add-in (`EasyPDM_SolidWorks_Addin_vX.zip`, installed with
+- **FreeCAD** — the **EasyPDM workbench**, an add-on with [its own wiki](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki): add
+  `https://github.com/pawelcel/EasyPDM-FreeCAD` under Edit → Preferences → Addon Manager →
+  Custom repositories and install **EasyPDM** from Tools → Addon manager, then restart. Its menu
+  and toolbar hold Upload, Download, the lock and Log in / Log out; a **document panel** beside
+  the model tree shows the item you have open and, for an assembly, which components have a
+  newer file in EasyPDM — and Upload refuses to send work built on those. Texts follow
+  FreeCAD's language (English, Polish, German).
+
+  ![The EasyPDM workbench in FreeCAD: its menu, its toolbar and the document panel](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-FreeCAD/images/workbench.png)
+
+- **SolidWorks** — *for testing in 0.9:* the add-in (`EasyPDM_SolidWorks_Addin_vX.zip`, installed with
   `install.cmd` as administrator, the compiled `.swp` macros beside it) adds an **EasyPDM**
   menu and toolbar that run the macros. Without it, the same four commands can be put on
   toolbar buttons from the macros (Tools → Customize → Commands → Macro); the
@@ -59,7 +63,8 @@ download the ones matching your CAD program and the version of EasyPDM your comp
   lists which procedure goes on which button.
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
-- **SolidCraft** — EasyPDM: Upload / Download / Log in / Log out in the File menu.
+- **SolidCraft** — Plugins → EasyPDM → Upload / Download / Log in / Log out (SolidCraft 0.43 or
+  later), see [SolidCraft](#solidcraft).
 
 ### Logging in through the browser
 
@@ -74,10 +79,10 @@ this; the macros' login with login and password still works for them.
 
 ## Shared behavior worth knowing
 
-- **PDM link tracking**: once a document is uploaded, the macro remembers which PDM
-  item it belongs to (SolidWorks/Inventor: a custom file property; FreeCAD: read back
-  from the server by file name) — re-running Upload on the same file attaches a new
-  revision instead of asking again.
+- **PDM link tracking**: once a document is uploaded, it remembers which PDM item it belongs
+  to (SolidWorks/Inventor: a custom file property; FreeCAD: its label, the record name with the
+  revision; SolidCraft: the design's metadata) — re-running Upload on the same file attaches a
+  new version instead of asking again.
 - **STEP/PDF export questions** are always asked *last*, after the macro has confirmed
   the upload can actually go through (e.g. after you've agreed to a new revision, or
   confirmed the item isn't locked) — so you're never asked to export something for an
@@ -98,7 +103,7 @@ block on each — for **FreeCAD** (TechDraw templates) and **SolidWorks** (sheet
 
 ### FreeCAD
 
-The FreeCAD macros fill the sheet in from EasyPDM:
+The FreeCAD add-on fills the sheet in from EasyPDM:
 
 - **Upload** fills the sheet before it saves and sends the document, so the CAD file and
   the PDF in EasyPDM carry the current title block — all but **drawn by**, which stays empty
@@ -107,6 +112,8 @@ The FreeCAD macros fill the sheet in from EasyPDM:
   every upload, until the page has it. A document without a drawing page is left alone.
 - **Download** refreshes the sheet after opening the file, so the CAD file shows the current
   people and dates too.
+- **Refresh drawing sheet** (in the EasyPDM menu and the document panel) fills it in with the
+  item's current data at any time, without uploading.
 - To start a drawing with the sheet, insert one of the templates (in the add-on's
   `freecad/EasyPDM/templates/` folder, `EasyPDM_A3_Landscape.svg` and its A2/A1 siblings) via
   TechDraw → Insert page using template; the next upload fills it in.
@@ -157,32 +164,42 @@ in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD/blob
 ## SolidCraft
 
 SolidCraft plugins have no network access, so the integration has two parts: the **EasyPDM
-plugin**, whose File-menu entries leave each action as a request in an outbox folder in
-Documents, and the **EasyPDM companion**, a small program on the same computer that does the
-talking to the server — exactly the way the FreeCAD and SolidWorks macros do.
+plugin**, whose menu entries leave each action as a request in an outbox folder in Documents,
+and the **EasyPDM companion**, a small program on the same computer that does the talking to
+the server — exactly the way the FreeCAD and SolidWorks integrations do. It needs **SolidCraft
+0.43** or later: Upload saves and exports through SolidCraft's file commands, and only 0.43's
+install dialog can grant a plugin those.
 
-Setting it up, once per computer (from `EasyPDM_Companion_…_vX.zip` in the release):
+Setting it up, once per computer (from `EasyPDM_Companion_…_vX.zip` in the release, which holds
+the plugin too):
 
 1. `easypdm-companion login --server http://your-server:port` — allow the sign-in in the
    browser.
 2. `easypdm-companion setup-solidcraft` — prepares the plugin for this computer as
    `Documents/EasyPDM/easypdm-solidcraft.zip`.
-3. In SolidCraft: Preferences → Plugins → Install plugin…, pick that file and allow the
-   `file` commands and the `outbox` folder (read and write).
+3. In SolidCraft: Plugins → **Install plugin…**, pick that file, and in the install dialog allow
+   **Reading and writing files** and choose the `Documents/EasyPDM/outbox` folder for
+   “outbox”.
 4. `easypdm-companion autostart` — the companion starts in the background whenever you log
-   in and reports each outcome as a desktop notification.
-5. For downloads to open in SolidCraft: Preferences → Assistant → Let AI agents connect.
+   in and reports each outcome as a desktop notification. (Or keep `easypdm-companion watch`
+   running in a terminal to see what it does.)
+5. For downloads to open in SolidCraft: Preferences → Assistant → *Agents through MCP* →
+   **Let AI agents connect**.
 
-Then, in the File menu:
+Then, under **Plugins → EasyPDM**:
 
-- **EasyPDM: Upload** — the item of a new design is created or picked in the browser; after
-  that the design remembers its item, and SolidCraft's part number and revision show the
-  EasyPDM record name and revision. The design goes up as `<record name>.<revision>.sc` with a
-  STEP, a preview and the mass. A released item gets a new revision only with a comment
-  (the Comment field of the Upload form).
-- **EasyPDM: Download** — pick the item in the browser; its current design lands in
+- **Upload** — the item of a new design is created or picked in the browser (an assembly is
+  proposed as an Assembly); after that the design remembers its item, and SolidCraft's part
+  number and revision show the EasyPDM record name and revision. The design goes up as
+  `<record name>.<revision>.sc` with a STEP, a preview with a transparent background and the
+  mass. A released item gets a new revision only with a comment (the Comment field of the
+  Upload form).
+- **Download** — pick the item in the browser; its current design lands in
   `Documents/EasyPDM/designs` and opens in SolidCraft.
-- **EasyPDM: Log in / Log out**.
+- **Log in / Log out**.
+
+Both show in the browser's transfer panel file by file, and the companion brings the browser
+window to the front when it hands a request to an EasyPDM tab that is already open.
 
 **Assemblies**: when a design links other designs (Insert Design), Upload sends each of them
 first as an item of its own — new ones are created or picked in the browser as components,

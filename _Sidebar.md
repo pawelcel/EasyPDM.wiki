@@ -13,3 +13,4 @@
 - [Releases](https://github.com/pawelcel/EasyPDM/releases)
 - [Changelog](https://github.com/pawelcel/EasyPDM/blob/main/CHANGELOG.md)
 - [Live demo](https://easypdmdemo.celmer.info/)
+- [FreeCAD add-on wiki](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki)
