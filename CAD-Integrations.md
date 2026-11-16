@@ -101,6 +101,27 @@ EasyPDM comes with **A3, A2 and A1 landscape sheets** — an ISO 5457 frame with
 references (numbers along the top and bottom, letters down the sides) and the same title
 block on each — for **FreeCAD** (TechDraw templates) and **SolidWorks** (sheet formats).
 
+### Where the sheets are
+
+> **SolidWorks** — not attached to the releases; they live in the repository, in
+> [`EasyPDM.SolidWorks/templates`](https://github.com/pawelcel/EasyPDM/tree/main/EasyPDM.SolidWorks/templates).
+> Download the two files of each size you use, put them in one folder and add that folder under
+> Tools → Options → File Locations (*Sheet Formats* and *Document Templates*).
+>
+> **FreeCAD** — they come with the add-on, nothing to download: in its folder
+> `freecad/EasyPDM/templates/` inside FreeCAD's `Mod` folder (TechDraw → Insert page using
+> template, then find that folder), also in
+> [the add-on's repository](https://github.com/pawelcel/EasyPDM-FreeCAD/tree/main/freecad/EasyPDM/templates).
+
+| Size | SolidWorks sheet format | SolidWorks drawing template | FreeCAD TechDraw template |
+|---|---|---|---|
+| A3 | [EasyPDM_A3_Landscape.slddrt](https://github.com/pawelcel/EasyPDM/raw/main/EasyPDM.SolidWorks/templates/EasyPDM_A3_Landscape.slddrt) | [EasyPDM_A3_Landscape.drwdot](https://github.com/pawelcel/EasyPDM/raw/main/EasyPDM.SolidWorks/templates/EasyPDM_A3_Landscape.drwdot) | [EasyPDM_A3_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD/raw/main/freecad/EasyPDM/templates/EasyPDM_A3_Landscape.svg) |
+| A2 | [EasyPDM_A2_Landscape.slddrt](https://github.com/pawelcel/EasyPDM/raw/main/EasyPDM.SolidWorks/templates/EasyPDM_A2_Landscape.slddrt) | [EasyPDM_A2_Landscape.drwdot](https://github.com/pawelcel/EasyPDM/raw/main/EasyPDM.SolidWorks/templates/EasyPDM_A2_Landscape.drwdot) | [EasyPDM_A2_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD/raw/main/freecad/EasyPDM/templates/EasyPDM_A2_Landscape.svg) |
+| A1 | [EasyPDM_A1_Landscape.slddrt](https://github.com/pawelcel/EasyPDM/raw/main/EasyPDM.SolidWorks/templates/EasyPDM_A1_Landscape.slddrt) | [EasyPDM_A1_Landscape.drwdot](https://github.com/pawelcel/EasyPDM/raw/main/EasyPDM.SolidWorks/templates/EasyPDM_A1_Landscape.drwdot) | [EasyPDM_A1_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD/raw/main/freecad/EasyPDM/templates/EasyPDM_A1_Landscape.svg) |
+
+These links are the current sheets; for the sheets of an older EasyPDM version, open the folder
+at that version's tag (the release notes link it).
+
 ### FreeCAD
 
 The FreeCAD add-on fills the sheet in from EasyPDM:
