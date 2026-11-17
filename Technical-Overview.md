@@ -20,11 +20,11 @@ repository (also available in Polish and German).
 - **Tests** — `EasyPDM.Api.Tests`, xUnit + `WebApplicationFactory`, run the whole
   application against a real PostgreSQL instance (a separate schema, reset before every
   test class).
-- **CAD integrations** — `EasyPDM.SolidWorks/`, `EasyPDM.Inventor/` (VBA macros; the
-  SolidWorks `Addin/` is a .NET Framework COM add-in that runs them), `EasyPDM.SolidCraft/` (a
+- **CAD integrations** — `EasyPDM.Inventor/` (VBA macros), `EasyPDM.SolidCraft/` (a
   WebAssembly plugin) with `EasyPDM.Companion/` (.NET, does the network part SolidCraft
-  plugins cannot), and the FreeCAD add-on in its own repository,
-  [pawelcel/EasyPDM-FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD) — all talk to the same REST API a browser session uses. See
+  plugins cannot), and in repositories of their own the FreeCAD add-on,
+  [pawelcel/EasyPDM-FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD), and the SolidWorks macros
+  and add-in, [pawelcel/EasyPDM-SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks) — all talk to the same REST API a browser session uses. See
   [CAD Integrations](CAD-Integrations).
 
 ## Data model, in brief
