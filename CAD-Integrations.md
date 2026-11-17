@@ -34,14 +34,14 @@ exact behavior, and anything version-specific worth knowing:
 - **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD)** — an add-on with an EasyPDM workbench, in its own repository,
   with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
-- **[SolidCraft](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.SolidCraft/README.md)**
-  — a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step](SolidCraft).
+- **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step](SolidCraft).
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
-The SolidWorks macros come from [their repository](https://github.com/pawelcel/EasyPDM-SolidWorks) (up to EasyPDM 0.9.0 they were attached
-to its releases). Everything else is attached to every [release](https://github.com/pawelcel/EasyPDM/releases):
-the Inventor macros and the companion for Windows and Linux —
-download the ones matching your CAD program and the version of EasyPDM your company runs.
+The SolidWorks macros come from [their repository](https://github.com/pawelcel/EasyPDM-SolidWorks), and the
+SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft/releases) (up to EasyPDM 0.9.0
+both were attached to EasyPDM's releases). The Inventor macros are attached to every
+[EasyPDM release](https://github.com/pawelcel/EasyPDM/releases) — download the ones matching the
+version of EasyPDM your company runs.
 
 ## The EasyPDM menu
 

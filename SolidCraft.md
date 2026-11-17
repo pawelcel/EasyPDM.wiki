@@ -17,7 +17,8 @@ picking items. Without the companion running, the menu entries do nothing visibl
 
 - **SolidCraft 0.43** or later (0.42 cannot give a plugin the file access Upload needs).
 - An **EasyPDM 0.9** server, and your login to it in the browser.
-- From the [EasyPDM release](https://github.com/pawelcel/EasyPDM/releases):
+- From the [EasyPDM for SolidCraft releases](https://github.com/pawelcel/EasyPDM-SolidCraft/releases) (for EasyPDM 0.9.0, from
+  [its release](https://github.com/pawelcel/EasyPDM/releases/tag/v0.9.0)):
   `EasyPDM_SolidCraft_Companion_win-x64_vX.zip` (Windows) or
   `EasyPDM_SolidCraft_Companion_linux-x64_vX.zip` (Linux). It holds the companion program and
   the plugin. Nothing else to install: no .NET, no Python.
