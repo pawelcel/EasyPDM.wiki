@@ -70,8 +70,10 @@ semantics, numbering-sequence recovery, etc.) is in `TECHNICAL.md`'s "Data model
 ## Login and access
 
 Session-cookie auth (`pdm_session`, 30-day validity), PBKDF2 password hashing; the
-database keeps only a SHA-256 of each session token. CAD macros log in with their own
-revocable token (`POST /api/auth/macro-login`, also stored only as a hash). Two
+database keeps only a SHA-256 of each session token. CAD programs hold their own revocable
+token, valid for a year and also stored only as a hash — got by approving the program in the
+browser (device login, `POST /api/auth/device/start` / `token`, EasyPDM 0.9) or, for older
+setups, from `POST /api/auth/macro-login` with a password. Two
 roles: **administrator** (full access, every project) and **user** (only projects
 they're assigned to via `project_users`). A fresh, empty database seeds a default
 `admin`/`admin` account on first startup — change the password immediately.
@@ -83,7 +85,10 @@ The REST API (`/api/*`) is grouped by resource: auth (including the browser-logi
 items/nodes (create, move, duplicate, delete, status, lock/release), relations/BOM,
 attachments and documentation download, materials/manufacturers/clients catalogs, users,
 notifications, processes, documentation languages and document labels, the drawing title
-block data (`GET /api/items/{id}/title-block`), and system settings (numbering, storage,
+block data (`GET /api/items/{id}/title-block`), client verification and project documents,
+the CAD-side helpers (form requests to the open browser tab, the transfer progress list, and
+`POST /api/items/cad-versions`, which tells a CAD program whether its local copies of
+components are the current files), and system settings (numbering, storage,
 allowed file types, backups, logs, company profile). The full,
 authoritative endpoint table is in `TECHNICAL.md`.
 
@@ -93,9 +98,9 @@ Three ways to run EasyPDM, all covered in detail in `TECHNICAL.md`:
 
 - **Windows installer** (`packaging/windows/`, Inno Setup) — produces
   `EasyPDM_Windows_v<version>.exe`.
-- **Linux, Docker** — `install-easypdm-docker.sh` / `docker-compose.yml`, pulling
-  published images from `ghcr.io/pawelcel/easypdm-api` and
-  `ghcr.io/pawelcel/easypdm-postgres`.
+- **Linux, Docker** — `install-easypdm-docker.sh` builds the images from a clone; without
+  cloning, `docker-compose.yml` alone pulls the published images
+  `ghcr.io/pawelcel/easypdm-api` and `ghcr.io/pawelcel/easypdm-postgres`.
 - **Linux, native** — `install-easypdm-linux.sh`, a self-contained
   `EasyPDM-Linux-x64_v<version>.tar.gz` package installed as a `systemd` service.
 
@@ -106,8 +111,7 @@ push/PR, Windows/Linux installer builds that actually install and smoke-test the
 on a clean runner, Docker image publishing (`:edge` on every push to `main`, `:latest`
 + `:vX.Y.Z` on a version tag), and `create-release-draft.yml`, which on a version tag
 checks that the version numbers in the repo match the tag, builds both installers,
-attaches the Inventor macro files and the companion
-for Windows and Linux with the SolidCraft plugin (named with the release version), extracts
-release notes from the matching `CHANGELOG.md` section, and opens a **draft** GitHub
-Release — publishing is always a deliberate, manual last step. The FreeCAD add-on has its own
-check and release workflows in its repository.
+attaches the Inventor macro files, extracts release notes from the matching `CHANGELOG.md`
+section, and opens a **draft** GitHub Release — publishing is always a deliberate, manual last
+step. `reset-demo-db.yml` resets the public demo's database daily. The FreeCAD, SolidWorks and
+SolidCraft integrations each have their own check and release workflows in their repositories.

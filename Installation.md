@@ -46,7 +46,7 @@ Download the ready-made `EasyPDM-Linux-x64_v<version>.tar.gz` package from the
 yourself, then:
 
 ```bash
-tar xzf EasyPDM-Linux-x64_v<version>.tar.gz && cd EasyPDM-Linux-x64_v<version>
+mkdir easypdm && tar xzf EasyPDM-Linux-x64_v<version>.tar.gz -C easypdm && cd easypdm   # the archive has no top-level folder
 sudo ./install-easypdm-linux.sh
 ```
 
@@ -56,7 +56,8 @@ starts automatically with the machine.
 ## Either way
 
 EasyPDM ends up reachable at `http://localhost:5000` (or the machine's address on your
-network, from another computer).
+network, from another computer) — or at the next free port if 5000 is already taken; the
+installer prints the address at the end.
 
 For upgrading an existing install, uninstalling, changing the storage location, backup
 configuration, or running EasyPDM as a developer (without the installer), see
@@ -73,4 +74,4 @@ to explore instead of a blank slate. A notification points it out and reminds yo
 clear it (Settings → File storage → Danger zone) before real use.
 
 After logging in: pick a project (or create a new one, if you have permission), then
-install the macro for your CAD program — see [CAD Integrations](CAD-Integrations).
+install the add-on or macros for your CAD program — see [CAD Integrations](CAD-Integrations).

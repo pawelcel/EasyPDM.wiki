@@ -51,8 +51,11 @@ Want to try it before installing anything? There's a public demo, database reset
 ## Elsewhere
 
 - [Source code and issue tracker](https://github.com/pawelcel/EasyPDM)
-- [Releases](https://github.com/pawelcel/EasyPDM/releases) — installers and CAD macro
-  downloads for each version
+- [Releases](https://github.com/pawelcel/EasyPDM/releases) — the server installers and the
+  Inventor macros for each version; the CAD integrations are released from their own
+  repositories: [FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD/releases),
+  [SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks/releases),
+  [SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft/releases)
 - [Changelog](https://github.com/pawelcel/EasyPDM/blob/main/CHANGELOG.md)
 
 This wiki is a companion to the documentation shipped in the repository itself (the

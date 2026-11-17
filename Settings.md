@@ -56,8 +56,9 @@ from them when describing items.
 add-ons and companion — also those signed in through the browser, see
 [CAD Integrations](CAD-Integrations#logging-in-through-the-browser)) gets its own token,
 separate from the browser, valid for a year. The list shows which macro, whose it
-is, when it was last used and when it logged in. The bin signs out only that macro — it
-asks for the password at its next operation. Changing a user's password signs out all of
+is, when it was last used and when it logged in. The bin signs out only that macro — at its
+next operation it opens the browser sign-in again (on servers before 0.9: asks for the
+password). Changing a user's password signs out all of
 their macros.
 
 ---
@@ -76,8 +77,9 @@ limit in MB (empty = no limit) — a CAD assembly can be allowed 1000 MB while a
 50. A file of any other type, or over its limit, is refused in every place that stores a
 file: CAD macro uploads, attachments, project and client documents. An oversized upload
 is stopped before it is written to disk.
-"Add the types the CAD macros use" fills in what the macros send (`.fcstd`, `.sldprt`,
-`.sldasm`, `.slddrw`, `.ipt`, `.iam`, `.idw`, `.dwg`, `.step`, `.stp`, `.pdf`, `.png`),
+"Add the types the CAD macros use" fills in what the CAD integrations send (`.fcstd`,
+`.sldprt`, `.sldasm`, `.slddrw`, `.ipt`, `.iam`, `.idw`, `.dwg`, `.sc` for SolidCraft,
+`.step`, `.stp`, `.pdf`, `.png`),
 and the page warns while one of them is missing, as in the screenshot — a list that
 forgets `.png` would quietly break every macro's preview image.
 
@@ -150,7 +152,7 @@ how many items it is on.
 
 The **company name** and **logo** (PNG or JPEG, up to 2 MB, ideally square on a white or
 transparent background) that the CAD macros put into the drawing title block. See
-[CAD Integrations → Drawing sheets](CAD-Integrations#drawing-sheets-freecad).
+[CAD Integrations → Drawing sheets](CAD-Integrations#drawing-sheets).
 
 ---
 

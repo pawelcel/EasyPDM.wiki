@@ -17,8 +17,7 @@ picking items. Without the companion running, the menu entries do nothing visibl
 
 - **SolidCraft 0.43** or later (0.42 cannot give a plugin the file access Upload needs).
 - An **EasyPDM 0.9** server, and your login to it in the browser.
-- From the [EasyPDM for SolidCraft releases](https://github.com/pawelcel/EasyPDM-SolidCraft/releases) (for EasyPDM 0.9.0, from
-  [its release](https://github.com/pawelcel/EasyPDM/releases/tag/v0.9.0)):
+- From the [latest EasyPDM for SolidCraft release](https://github.com/pawelcel/EasyPDM-SolidCraft/releases/latest):
   `EasyPDM_SolidCraft_Companion_win-x64_vX.zip` (Windows) or
   `EasyPDM_SolidCraft_Companion_linux-x64_vX.zip` (Linux). It holds the companion program and
   the plugin. Nothing else to install: no .NET, no Python.
@@ -105,8 +104,8 @@ revision show EasyPDM's record name and revision; the next Upload goes straight 
 
 ## Using it
 
-- **Upload** — the design goes up as `<record name>.<revision>.sc`, with a STEP, a preview and
-  the mass. A design that links other designs (Insert Design) is an assembly: each linked design
+- **Upload** — the design goes up as `<record name>.<revision>.sc`, with a STEP, a preview (its
+  background cut out, as FreeCAD's previews are) and the mass. A design that links other designs (Insert Design) is an assembly: each linked design
   goes up first as an item of its own, then the assembly with SolidCraft's quantities as its BOM.
   A released item gets a new revision only with a comment (the **Comment** field of the Upload
   form).
@@ -124,7 +123,7 @@ Progress shows in the browser's transfer panel, file by file.
 | Run works, but nothing happens in the browser | The companion is not running: start `./easypdm-companion watch` (step 5). |
 | The companion says *Not logged in* | Step 2 again. |
 | A download is saved but does not open | Step 6. |
-| The browser tab does not come to the front | The request waits in the EasyPDM tab already open; switch to it. |
+| The browser tab does not come to the front | The companion normally brings it forward; when the desktop does not allow it, the request still waits in the EasyPDM tab already open — switch to it. |
 
 Requests are files: every action leaves `<id>.request.json` in the outbox and, once handled,
 `<id>.result.json` beside it with what happened.

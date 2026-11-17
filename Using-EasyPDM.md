@@ -56,7 +56,7 @@ A Part has one of four kinds, each with a different set of fields:
 | Kind | Additional fields |
 |---|---|
 | Manufactured | Material, Processes, Price, Additional notes |
-| Purchased | Manufacturer, Series/Type, Subtype, Order number 1/2, Mass, Price, Additional notes |
+| Purchased | Manufacturer, Series/Type, Subtype, Order number 1/2, Price, Additional notes |
 | Standard | Material, Norm, Additional notes |
 | Client-supplied | Client, Name 2, Additional notes |
 
@@ -193,6 +193,11 @@ everyone else (see [Settings → Users](Settings#users)).
 The **Whole database** tab searches all items regardless of project — by name, number,
 tags, kind. Filters can be saved for reuse.
 
+When you add a tag to an item, the field lists the tags already in use (those the item does
+not have yet) and narrows them as you type; picking one adds it, and a new tag is typed and
+added with Enter. Administrators see every tag with its count, and can delete unused ones,
+under [Settings → Tags](Settings#tags).
+
 ![Whole database: every item from every project, with filters by type, kind, manufacturer, client and tags](images/using-database.png)
 
 ## Downloadable documentation
@@ -205,8 +210,9 @@ as a ZIP (choosing which file extensions to include).
 ## Notifications
 
 A bell icon shows events needing your attention: items awaiting review, revisions, a
-client verification result on something you created, project assignment changes, low disk
-space (administrators), and more — each type can be turned off individually in
+client verification result on something you created, the report of a finished upload or
+download from a CAD program, project assignment changes, low disk space (administrators), and
+more — each type can be turned off individually in
 Settings → Notifications.
 
 ![The notifications list under the bell icon](images/using-notifications.png)

@@ -2,8 +2,8 @@
 
 EasyPDM works from inside **SolidWorks**, **Autodesk Inventor**, **FreeCAD** and
 **SolidCraft**. Each adds the same two operations inside the CAD program, with the same
-browser-driven flow (in FreeCAD and SolidWorks from an **EasyPDM menu**, see
-[below](#the-easypdm-menu)):
+browser-driven flow (in FreeCAD from an **EasyPDM** menu and toolbar, in SolidWorks from an
+**EasyPDM** tab, see [below](#the-easypdm-menu)):
 
 - **Upload** — send the active document to EasyPDM. Your browser opens (already logged
   in) and asks: new item, duplicate of an existing one (copies its properties, no
@@ -26,19 +26,21 @@ attachment, and can optionally be exported to PDF.
 Each platform has its own detailed README in the repository, covering installation,
 exact behavior, and anything version-specific worth knowing:
 
-- **[SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks)** — macros, drawing sheet and an add-in, in their own repository
-  (moved out of EasyPDM after 0.9.0); the macros are live-tested on SolidWorks 2026.
+- **[SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks)** — an add-in with an EasyPDM tab and a document
+  panel, the macros it runs and the drawing sheet, in their own repository (moved out of
+  EasyPDM after 0.9.0), with [a wiki of its own](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki); the macros are live-tested on
+  SolidWorks 2024 and 2026, the add-in on SOLIDWORKS 2024 SP5.
 - **[Autodesk Inventor](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.Inventor/README.md)**
-  — live-tested on Inventor 2027.1; see its "Known risks" section for two Inventor-specific
-  COM automation quirks worth knowing if you ever need to touch the macro's source.
+  — live-tested on Inventor 2027.1; no longer developed (there is no Inventor licence to test
+  on any more), kept working against the server.
 - **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD)** — an add-on with an EasyPDM workbench, in its own repository,
   with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
 - **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step](SolidCraft).
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
-The SolidWorks macros come from [their repository](https://github.com/pawelcel/EasyPDM-SolidWorks), and the
-SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft/releases) (up to EasyPDM 0.9.0
+The SolidWorks add-in and its compiled macros come from [its releases](https://github.com/pawelcel/EasyPDM-SolidWorks/releases)
+(installing step by step: [its wiki](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki/Installation)), and the SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft/releases) (up to EasyPDM 0.9.0
 both were attached to EasyPDM's releases). The Inventor macros are attached to every
 [EasyPDM release](https://github.com/pawelcel/EasyPDM/releases) — download the ones matching the
 version of EasyPDM your company runs.
@@ -55,12 +57,16 @@ version of EasyPDM your company runs.
 
   ![The EasyPDM workbench in FreeCAD: its menu, its toolbar and the document panel](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-FreeCAD/images/workbench.png)
 
-- **SolidWorks** — Upload, Download, Log in and Log out go on toolbar buttons from the macros
-  (Tools → Customize → Commands → Macro); the
-  [README](https://github.com/pawelcel/EasyPDM-SolidWorks#an-easypdm-toolbar)
-  lists which procedure goes on which button. An add-in with an EasyPDM tab, a document panel
-  like FreeCAD's and Upload refusing outdated components is in
-  [the repository](https://github.com/pawelcel/EasyPDM-SolidWorks/tree/main/Addin), being tested on SolidWorks and not released yet.
+- **SolidWorks** — the **EasyPDM add-in**, with [its own wiki](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki): an **EasyPDM** tab in the
+  CommandManager with Upload, Download, Lock and Log in/out, and a **document panel** in the
+  Task Pane like FreeCAD's — the item you have open and, for an assembly, which components have
+  a newer file in EasyPDM; Upload refuses to send work built on those. Texts follow SOLIDWORKS'
+  language. Without the add-in, the four macro commands can still go on toolbar buttons
+  (Tools → Customize → Commands → Macro; the
+  [README](https://github.com/pawelcel/EasyPDM-SolidWorks#an-easypdm-toolbar) lists which
+  procedure goes on which button).
+
+  ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks/images/panel-part.png)
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
 - **SolidCraft** — Plugins → EasyPDM → Upload / Download / Log in / Log out (SolidCraft 0.43 or
@@ -72,8 +78,9 @@ version of EasyPDM your company runs.
 the browser, where you are logged in (or log in first); EasyPDM shows which program asks and
 the same code, and **Allow** signs the program in. It then holds its own token, listed under
 [Settings → Users](Settings#users) like any macro login and revocable there. Allow only a
-request whose code matches the one your program shows. Servers older than 0.9 do not know
-this; the macros' login with login and password still works for them.
+request whose code matches the one your program shows. Upload and Download start the same
+sign-in by themselves when there is no valid login. Servers older than 0.9 do not know this;
+the macros' login with login and password still works for them.
 
 ![EasyPDM asking whether to let a program sign in](images/device-login.png)
 
@@ -190,5 +197,3 @@ program beside SolidCraft that does the talking to the server (SolidCraft plugin
 access). Installing it, step by step with screenshots: **[SolidCraft](SolidCraft)**.
 
 ![SolidCraft's Plugins menu with EasyPDM's commands, and the same as buttons on the ribbon](images/solidcraft-plugins-menu.png)
-for it.
-

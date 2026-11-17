@@ -16,3 +16,5 @@
 - [Changelog](https://github.com/pawelcel/EasyPDM/blob/main/CHANGELOG.md)
 - [Live demo](https://easypdmdemo.celmer.info/)
 - [FreeCAD add-on wiki](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki)
+- [SolidWorks add-in wiki](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki)
+- [SolidCraft plugin](https://github.com/pawelcel/EasyPDM-SolidCraft)
