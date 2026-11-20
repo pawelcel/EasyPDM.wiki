@@ -26,47 +26,47 @@ attachment, and can optionally be exported to PDF.
 Each platform has its own detailed README in the repository, covering installation,
 exact behavior, and anything version-specific worth knowing:
 
-- **[SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks)** — an add-in with an EasyPDM tab and a document
+- **[SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon)** — an add-in with an EasyPDM tab and a document
   panel, the macros it runs and the drawing sheet, in their own repository (moved out of
-  EasyPDM after 0.9.0), with [a wiki of its own](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki); the macros are live-tested on
+  EasyPDM after 0.9.0), with [a wiki of its own](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki); the macros are live-tested on
   SolidWorks 2024 and 2026, the add-in on SOLIDWORKS 2024 SP5.
 - **[Autodesk Inventor](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.Inventor/README.md)**
   — live-tested on Inventor 2027.1; no longer developed (there is no Inventor licence to test
   on any more), kept working against the server.
-- **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD)** — an add-on with an EasyPDM workbench, in its own repository,
-  with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki) showing where everything is;
+- **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon)** — an add-on with an EasyPDM workbench, in its own repository,
+  with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
-- **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step](SolidCraft).
+- **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step](SolidCraft).
 
-The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD) through FreeCAD's Addon Manager.
-The SolidWorks add-in and its compiled macros come from [its releases](https://github.com/pawelcel/EasyPDM-SolidWorks/releases)
-(installing step by step: [its wiki](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki/Installation)), and the SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft/releases) (up to EasyPDM 0.9.0
+The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon) through FreeCAD's Addon Manager.
+The SolidWorks add-in and its compiled macros come from [its releases](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases)
+(installing step by step: [its wiki](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki/Installation)), and the SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases) (up to EasyPDM 0.9.0
 both were attached to EasyPDM's releases). The Inventor macros are attached to every
 [EasyPDM release](https://github.com/pawelcel/EasyPDM/releases) — download the ones matching the
 version of EasyPDM your company runs.
 
 ## The EasyPDM menu
 
-- **FreeCAD** — the **EasyPDM workbench**, an add-on with [its own wiki](https://github.com/pawelcel/EasyPDM-FreeCAD/wiki): add
-  `https://github.com/pawelcel/EasyPDM-FreeCAD` under Edit → Preferences → Addon Manager →
+- **FreeCAD** — the **EasyPDM workbench**, an add-on with [its own wiki](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/wiki): add
+  `https://github.com/pawelcel/EasyPDM-FreeCAD-Addon` under Edit → Preferences → Addon Manager →
   Custom repositories and install **EasyPDM** from Tools → Addon manager, then restart. Its menu
   and toolbar hold Upload, Download, the lock and Log in / Log out; a **document panel** beside
   the model tree shows the item you have open and, for an assembly, which components have a
   newer file in EasyPDM — and Upload refuses to send work built on those. Texts follow
   FreeCAD's language (English, Polish, German).
 
-  ![The EasyPDM workbench in FreeCAD: its menu, its toolbar and the document panel](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-FreeCAD/images/workbench.png)
+  ![The EasyPDM workbench in FreeCAD: its menu, its toolbar and the document panel](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-FreeCAD-Addon/images/workbench.png)
 
-- **SolidWorks** — the **EasyPDM add-in**, with [its own wiki](https://github.com/pawelcel/EasyPDM-SolidWorks/wiki): an **EasyPDM** tab in the
+- **SolidWorks** — the **EasyPDM add-in**, with [its own wiki](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki): an **EasyPDM** tab in the
   CommandManager with Upload, Download, Lock and Log in/out, and a **document panel** in the
   Task Pane like FreeCAD's — the item you have open and, for an assembly, which components have
   a newer file in EasyPDM; Upload refuses to send work built on those. Texts follow SOLIDWORKS'
   language. Without the add-in, the four macro commands can still go on toolbar buttons
   (Tools → Customize → Commands → Macro; the
-  [README](https://github.com/pawelcel/EasyPDM-SolidWorks#an-easypdm-toolbar) lists which
+  [README](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon#an-easypdm-toolbar) lists which
   procedure goes on which button).
 
-  ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks/images/panel-part.png)
+  ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks-Addon/images/panel-part.png)
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
 - **SolidCraft** — Plugins → EasyPDM → Upload / Download / Log in / Log out (SolidCraft 0.43 or
@@ -111,20 +111,20 @@ block on each — for **FreeCAD** (TechDraw templates) and **SolidWorks** (sheet
 ### Where the sheets are
 
 > **SolidWorks** — not attached to the releases; they live in the
-> [EasyPDM-SolidWorks repository, in `templates`](https://github.com/pawelcel/EasyPDM-SolidWorks/tree/main/templates).
+> [EasyPDM-SolidWorks-Addon repository, in `templates`](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/tree/main/templates).
 > Download the two files of each size you use, put them in one folder and add that folder under
 > Tools → Options → File Locations (*Sheet Formats* and *Document Templates*).
 >
 > **FreeCAD** — they come with the add-on, nothing to download: in its folder
 > `freecad/EasyPDM/templates/` inside FreeCAD's `Mod` folder (TechDraw → Insert page using
 > template, then find that folder), also in
-> [the add-on's repository](https://github.com/pawelcel/EasyPDM-FreeCAD/tree/main/freecad/EasyPDM/templates).
+> [the add-on's repository](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/tree/main/freecad/EasyPDM/templates).
 
 | Size | SolidWorks sheet format | SolidWorks drawing template | FreeCAD TechDraw template |
 |---|---|---|---|
-| A3 | [EasyPDM_A3_Landscape.slddrt](https://github.com/pawelcel/EasyPDM-SolidWorks/raw/main/templates/EasyPDM_A3_Landscape.slddrt) | [EasyPDM_A3_Landscape.drwdot](https://github.com/pawelcel/EasyPDM-SolidWorks/raw/main/templates/EasyPDM_A3_Landscape.drwdot) | [EasyPDM_A3_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD/raw/main/freecad/EasyPDM/templates/EasyPDM_A3_Landscape.svg) |
-| A2 | [EasyPDM_A2_Landscape.slddrt](https://github.com/pawelcel/EasyPDM-SolidWorks/raw/main/templates/EasyPDM_A2_Landscape.slddrt) | [EasyPDM_A2_Landscape.drwdot](https://github.com/pawelcel/EasyPDM-SolidWorks/raw/main/templates/EasyPDM_A2_Landscape.drwdot) | [EasyPDM_A2_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD/raw/main/freecad/EasyPDM/templates/EasyPDM_A2_Landscape.svg) |
-| A1 | [EasyPDM_A1_Landscape.slddrt](https://github.com/pawelcel/EasyPDM-SolidWorks/raw/main/templates/EasyPDM_A1_Landscape.slddrt) | [EasyPDM_A1_Landscape.drwdot](https://github.com/pawelcel/EasyPDM-SolidWorks/raw/main/templates/EasyPDM_A1_Landscape.drwdot) | [EasyPDM_A1_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD/raw/main/freecad/EasyPDM/templates/EasyPDM_A1_Landscape.svg) |
+| A3 | [EasyPDM_A3_Landscape.slddrt](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/raw/main/templates/EasyPDM_A3_Landscape.slddrt) | [EasyPDM_A3_Landscape.drwdot](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/raw/main/templates/EasyPDM_A3_Landscape.drwdot) | [EasyPDM_A3_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/raw/main/freecad/EasyPDM/templates/EasyPDM_A3_Landscape.svg) |
+| A2 | [EasyPDM_A2_Landscape.slddrt](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/raw/main/templates/EasyPDM_A2_Landscape.slddrt) | [EasyPDM_A2_Landscape.drwdot](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/raw/main/templates/EasyPDM_A2_Landscape.drwdot) | [EasyPDM_A2_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/raw/main/freecad/EasyPDM/templates/EasyPDM_A2_Landscape.svg) |
+| A1 | [EasyPDM_A1_Landscape.slddrt](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/raw/main/templates/EasyPDM_A1_Landscape.slddrt) | [EasyPDM_A1_Landscape.drwdot](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/raw/main/templates/EasyPDM_A1_Landscape.drwdot) | [EasyPDM_A1_Landscape.svg](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/raw/main/freecad/EasyPDM/templates/EasyPDM_A1_Landscape.svg) |
 
 These links are the current sheets; for the sheets of an older EasyPDM version, open the folder
 at that version's tag (the release notes link it).
@@ -160,7 +160,7 @@ something to show. Labels follow the project's main language — see
 ### SolidWorks
 
 1. Once: take the ready sheet formats (`.slddrt`) and drawing templates (`.drwdot`) for A3,
-   A2 and A1 from [`templates` in EasyPDM-SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks/tree/main/templates), put them in a folder and add it under Tools → Options → File
+   A2 and A1 from [`templates` in EasyPDM-SolidWorks-Addon](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/tree/main/templates), put them in a folder and add it under Tools → Options → File
    Locations. (The setup macro `EasyPDMSheetFormat.bas` builds the same files on a new drawing
    with an empty sheet format, if you ever need them rebuilt.)
 2. Start drawings from the EasyPDM template. When you **upload a drawing**, the Upload macro
@@ -171,7 +171,7 @@ something to show. Labels follow the project's main language — see
    logo" in the FeatureManager tree).
 3. Uploading a part or assembly never exports a PDF: the item's PDF is its drawing.
 
-Details are in the [SolidWorks README](https://github.com/pawelcel/EasyPDM-SolidWorks#drawing-sheet-with-the-title-block).
+Details are in the [SolidWorks README](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon#drawing-sheet-with-the-title-block).
 
 ### People in the PDF
 
@@ -187,7 +187,7 @@ other PDF is left as it is.
 ### Custom templates
 
 A custom template works too, as long as its fields use the same `pdm_*` names. Details are
-in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD/blob/main/docs/README.md#drawing-sheet-with-the-title-block).
+in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/blob/main/docs/README.md#drawing-sheet-with-the-title-block).
 
 ## SolidCraft
 

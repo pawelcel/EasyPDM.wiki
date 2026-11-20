@@ -21,10 +21,10 @@ repository (also available in Polish and German).
   application against a real PostgreSQL instance (a separate schema, reset before every
   test class).
 - **CAD integrations** — `EasyPDM.Inventor/` (VBA macros), and in repositories of their own
-  the FreeCAD add-on, [pawelcel/EasyPDM-FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD), the
-  SolidWorks macros and add-in, [pawelcel/EasyPDM-SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks),
+  the FreeCAD add-on, [pawelcel/EasyPDM-FreeCAD-Addon](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon), the
+  SolidWorks macros and add-in, [pawelcel/EasyPDM-SolidWorks-Addon](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon),
   and the SolidCraft plugin (WebAssembly) with its companion (.NET, the network part SolidCraft
-  plugins cannot do), [pawelcel/EasyPDM-SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft) — all talk to the same REST API a browser session uses. See
+  plugins cannot do), [pawelcel/EasyPDM-SolidCraft-Addon](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon) — all talk to the same REST API a browser session uses. See
   [CAD Integrations](CAD-Integrations).
 
 ## Data model, in brief
