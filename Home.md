@@ -25,7 +25,8 @@ Want to try it before installing anything? There's a public demo, database reset
 - **Drawing sheets filled in for you** — in FreeCAD and SolidWorks the title block (name
   with translations, revision, material, processes, revision table, company logo) is filled
   in straight from EasyPDM, and who drew and who approved the drawing are written into its
-  PDF when it goes to review and when it is released.
+  PDF when it goes to review and when it is released. An assembly drawing in FreeCAD gets a
+  parts list, numbered as the structure in EasyPDM, and its balloons the same numbers.
 - **Search across the whole company database**, not just the current project.
 - **Item locking** — while you're working on something, no one else can overwrite your
   changes without your consent.

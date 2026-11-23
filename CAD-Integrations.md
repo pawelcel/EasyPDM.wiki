@@ -159,6 +159,23 @@ something to show. Labels follow the project's main language — see
 
 ![The title block filled in from EasyPDM: a project in Polish with English and German translations](images/drawing-sheet-title-block.png)
 
+A value too long for its field — a long name, drawing number or company — is set in smaller
+lettering until it fits, down to 1.8 mm; short values keep their size.
+
+**Assembly drawings** (FreeCAD add-on 0.9.9 with EasyPDM 0.9.4 or later) also get a **parts
+list** on their first sheet, above the processes table: number, drawing number and quantity of
+each direct component, with the name's translations under the drawing number in a multilingual
+project. The numbers are the components' positions in the assembly's structure in EasyPDM, so
+reordering them there renumbers the list. It is half the title block's width; a row grows when
+its text needs more lines, and when the list would reach the revisions table or the top of the
+frame it continues in a column to its left. The **balloons** on the drawing get the same
+numbers: each balloon is set to the number of the component its arrow points at, whatever was
+typed into it, and a balloon on something not in the list keeps its text.
+
+![An assembly drawing: balloons 1–4 on the views and the parts list above the processes table](images/drawing-sheet-parts-list.png)
+
+![The parts list, the processes table and the title block, with German translations](images/drawing-sheet-parts-list-detail.png)
+
 ### SolidWorks
 
 1. Once: take the ready sheet formats (`.slddrt`) and drawing templates (`.drwdot`) for A3,
