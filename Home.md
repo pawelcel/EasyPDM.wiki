@@ -36,6 +36,18 @@ Want to try it before installing anything? There's a public demo, database reset
   stops being a question for someone's memory.
 - **Notifications** — a bell icon shows what needs your attention.
 
+## Video series
+
+On YouTube, [the whole playlist](https://www.youtube.com/playlist?list=PLe2vSF7-ieUA):
+
+1. [What a PDM is and why EasyPDM](https://youtu.be/OaqyJQCHkt4)
+2. [Installation — Windows, Docker or Linux](https://youtu.be/ZwAWCJN9tWg)
+3. [Projects and structure](https://youtu.be/ZB3pXQY6-e0)
+4. [From CAD to PDM — the upload macro](https://youtu.be/vMQPxwWQrGc)
+5. [A whole assembly — upload, download, update and drawings](https://youtu.be/vXHYbRlPu_s)
+6. [Every field of a part — statuses, locks, materials and processes](https://youtu.be/JxMLm7bmuck)
+7. [PDM → Drawing — the title block fills itself in](https://youtu.be/ZJiMQNJRsB0)
+
 ## Where to go next
 
 - **[Installation](Installation)** — Windows, Linux (Docker or native), and first login.

@@ -108,6 +108,8 @@ EasyPDM comes with **A3, A2 and A1 landscape sheets** — an ISO 5457 frame with
 references (numbers along the top and bottom, letters down the sides) and the same title
 block on each — for **FreeCAD** (TechDraw templates) and **SolidWorks** (sheet formats).
 
+▶️ The whole path from the PDM onto the drawing, shown in FreeCAD: [video 7 of the series](https://youtu.be/ZJiMQNJRsB0).
+
 ### Where the sheets are
 
 > **SolidWorks** — not attached to the releases; they live in the
