@@ -9,7 +9,7 @@ fetch files straight from within the CAD program — everything else (the browse
 catalogs, BOM) works the same regardless of what you design in.
 
 Want to try it before installing anything? There's a public demo, database reset daily:
-**https://easypdmdemo.celmer.info/**
+**https://easypdmdemo.celmer.info/** — log in as `admin`, password `admin`.
 
 ## What it gives you
 
