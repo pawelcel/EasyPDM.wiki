@@ -84,6 +84,27 @@ the macros' login with login and password still works for them.
 
 ![EasyPDM asking whether to let a program sign in](images/device-login.png)
 
+## Upload and Download in detail
+
+- **Assemblies**: the components are shown up front as a tree. Only the main file asks
+  where it goes; its components follow the tree from the CAD program and join its project as
+  BOM positions. Components already in EasyPDM and still in work are updated in the same run
+  (CAD file, and STEP/PDF if you want them); released or under-review ones are named once and
+  left alone.
+- **One browser tab for all the forms**: a new component's form appears in the EasyPDM tab
+  you already have open, one after another, instead of a new tab and an OK click for each.
+  With no browser open the macro falls back to opening one.
+- **Drawings** are matched to their model by the models their views point at, not by file
+  name; a drawing of something never uploaded offers to send that model first.
+- **Name, mass and material travel with the document.** SolidWorks and Inventor write the
+  item's name into the `EasyPDM_Name` property for title blocks, and both fill in the mass and
+  material, which also start the browser's Material field off filled in (a material EasyPDM
+  has never seen joins the catalog). FreeCAD computes a part's mass from its volume and the
+  density of its material at upload, and names the part's solid and an assembly's links after
+  their items.
+- **Download** of an assembly fetches its whole component tree and opens the main file; a
+  current drawing, if there is one, is saved next to it without being opened.
+
 ## Shared behavior worth knowing
 
 - **PDM link tracking**: once a document is uploaded, it remembers which PDM item it belongs

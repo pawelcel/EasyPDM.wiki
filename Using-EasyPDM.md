@@ -49,6 +49,30 @@ leaving the project.
 
 ![A project's panel: properties, client and project lead, dates, main language and the languages of a multilingual project, quote and order confirmation](images/using-project.png)
 
+## The model preview
+
+Above an item's properties sits a preview box with a **2D/3D** switch: 2D shows the PDF
+drawing, 3D shows a **picture of the model** that the CAD add-on or macro takes when you
+upload. It is taken once, on the machine that already has the model open, instead of the
+browser rendering the STEP file every time the item is opened.
+
+- **The picture comes with the STEP.** If you clear "Export and upload STEP model" in the
+  upload window, there is no picture either, and the box tells you so.
+- **Deleting the STEP deletes the picture.** It only ever depicted that model.
+
+For large models the upload window warns you before you confirm: exporting a STEP happens
+inside your CAD program, and for a big assembly that can take minutes.
+
+## Watching an upload or a download
+
+While a CAD program is sending files to EasyPDM or fetching them, the app shows a list of
+those files on the right. Each one is ticked off as it completes, the one in progress spins,
+and a counter says "3 of 7"; a failure is marked in red and the rest carries on. An
+assembly's list is laid out like its tree, and a finished sub-assembly folds into one line
+with a "+N" count. **Cancel** stops the rest of the transfer after the file already on its
+way; whatever has gone through stays, and the notifications get a report of how far it got.
+It works the same from every CAD program, in both directions.
+
 ## Parts and Assemblies — kinds and properties
 
 A Part has one of four kinds, each with a different set of fields:
@@ -203,7 +227,14 @@ under [Settings → Tags](Settings#tags).
 ## Downloadable documentation
 
 From a Project, Assembly, or Part you can download the complete set of attached files
-as a ZIP (choosing which file extensions to include).
+as a ZIP, choosing which file extensions to include — handy for sending a full set of
+drawings to a client. For an assembly the dialog also offers its **BOM** and **aggregated
+BOM** (the same CSV files as under the BOM list), packed into the same ZIP.
+
+The archive is named after what it came from and the day: an item's number, name and
+revision as in its CAD file names, or the project's name, then the date as year-month-day —
+e.g. `5(Assembly).A 2026-11-25.zip` — so several downloads don't get mixed up. All files are
+on one level inside it.
 
 ![Download documentation: pick which file types go into the ZIP](images/using-documentation.png)
 
