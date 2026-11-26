@@ -48,6 +48,7 @@ On YouTube, [the whole playlist](https://www.youtube.com/playlist?list=PLe2vSF7-
 5. [A whole assembly — upload, download, update and drawings](https://youtu.be/vXHYbRlPu_s)
 6. [Every field of a part — statuses, locks, materials and processes](https://youtu.be/JxMLm7bmuck)
 7. [PDM → Drawing — the title block fills itself in](https://youtu.be/ZJiMQNJRsB0)
+8. [BOM and documentation — the bill of materials nobody retypes](https://youtu.be/mJW8TSQ7EpU)
 
 ## Where to go next
 
