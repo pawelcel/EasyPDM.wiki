@@ -55,6 +55,25 @@ someone off; changing the project's client or Name 2 removes the people who no l
 
 ![The project's order documents and, below them, the people on the client's side: the project lead and the others with their roles](images/using-project-people.png)
 
+## People in the company and who works on an assembly
+
+The company's side has a card of its own below the client's: the **project lead in the
+company**, picked among EasyPDM users, and the **people taking part**, each with a role
+(design, process planning, drawings…); one person can hold several roles. You can pick the
+users who have access to the project (Settings → Users → project access) and the
+administrators. An administrator edits it, and someone who loses access to the project leaves
+its team.
+
+![The project's people in the company: the lead and the people taking part with their roles](images/using-project-team.png)
+
+Each **assembly** in a project has a card **People working on this assembly**: who of the
+project's team works on it — any number of people, and one person can work on several
+assemblies — with a star for the one who **leads** that work (one at a time). The project's
+lead or an administrator assigns them; whoever leaves the project's team is taken off its
+assemblies too.
+
+![An assembly's card of people working on it, the lead marked with a star](images/using-assembly-assignees.png)
+
 ## The model preview
 
 Above an item's properties sits a preview box with a **2D/3D** switch: 2D shows the PDF
