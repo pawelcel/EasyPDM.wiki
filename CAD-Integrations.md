@@ -69,8 +69,8 @@ version of EasyPDM your company runs.
   ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks-Addon/images/panel-part.png)
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
-- **SolidCraft** — Plugins → EasyPDM → Upload / Download / Log in / Log out (SolidCraft 0.43 or
-  later), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
+- **SolidCraft** — Upload / Download / Log in / Log out in the **Plugins** group of the Model
+  ribbon (SolidCraft 0.43 or later; plugin 0.9.1 or later for current SolidCraft), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
 
 ### Logging in through the browser
 
@@ -231,9 +231,9 @@ in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD-Addo
 
 ## SolidCraft
 
-SolidCraft (0.43 or later) gets **Plugins → EasyPDM → Upload / Download / Log in / Log out**, also
-as buttons on the ribbon, through a plugin and the **EasyPDM SolidCraft companion**, a small
+SolidCraft (0.43 or later) gets **Upload / Download / Log in / Log out** as buttons in the
+**Plugins** group of the Model ribbon (up to 0.43 also under Plugins → EasyPDM), through a plugin and the **EasyPDM SolidCraft companion**, a small
 program beside SolidCraft that does the talking to the server (SolidCraft plugins have no network
 access). Installing it, step by step with screenshots: **[its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Installation)**.
 
-![SolidCraft's Plugins menu with EasyPDM's commands, and the same as buttons on the ribbon](images/solidcraft-plugins-menu.png)
+![SolidCraft's Model ribbon with EasyPDM's Upload, Download, Log in and Log out in its Plugins group](images/solidcraft-plugins-ribbon.png)
