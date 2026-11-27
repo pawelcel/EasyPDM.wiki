@@ -42,18 +42,18 @@ named slots take several files rather than replacing the previous one — a quot
 revised and re-sent, and the earlier version is worth keeping — and every file shows when
 it was uploaded and by whom.
 
-A project can also name the **person leading it on the client's side**, picked from that
-client's contacts (either the client's own, or one belonging to the specific Name 2 the
-project is linked to), with a button that shows their phone, e-mail and position without
-leaving the project.
+**People on the client's side** have a card of their own below the order documents. The
+**project lead** is picked from that client's contacts (either the client's own, or one belonging
+to the specific Name 2 the project is linked to). Below the lead, everyone else involved there is
+listed with their role in the project — purchasing, quality and acceptance, commissioning on
+site — from the same contacts; one person can be added several times with different roles. The
+ⓘ next to the lead and next to each person shows their phone, e-mail, position and address
+without leaving the project. An administrator adds people, edits a role in place and takes
+someone off; changing the project's client or Name 2 removes the people who no longer belong.
 
-Below the lead, **people on the client's side** lists everyone else involved there, each with
-their role in the project — purchasing, quality and acceptance, commissioning on site —
-picked from the same contacts as the lead. An administrator adds them, edits a role in place
-and takes someone off; changing the project's client or Name 2 removes the people who no
-longer belong to it.
+![A project's panel: properties, client, dates and the languages of a multilingual project](images/using-project.png)
 
-![A project's panel: properties, client and project lead, the people on the client's side with their roles, dates and the languages of a multilingual project](images/using-project.png)
+![The project's order documents and, below them, the people on the client's side: the project lead and the others with their roles](images/using-project-people.png)
 
 ## The model preview
 
