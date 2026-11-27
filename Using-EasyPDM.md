@@ -69,7 +69,8 @@ its team.
 Each **assembly** in a project has a card **People working on this assembly**: who of the
 project's team works on it — any number of people, and one person can work on several
 assemblies — with a star for the one who **leads** that work (one at a time). Only the
-**project's lead in the company** assigns them (an administrator picks the lead and the team),
+**project's lead in the company** assigns them, by picking a person in the card's list (it
+stays there, so more can be added at any time) (an administrator picks the lead and the team),
 and each person assigned gets a notification under the bell icon; whoever leaves the project's
 team is taken off its assemblies too.
 
