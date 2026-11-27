@@ -79,7 +79,7 @@ team is taken off its assemblies too.
 
 **My work** in the main menu lists the projects you take part in — as their lead in the
 company, on their team, or assigned to one of their assemblies — and, in each, the assemblies
-assigned to you. Under each assembly you add **progress entries**: what was done and how far
+assigned to you, each led by its number; click it to open the assembly in its project. Under each assembly you add **progress entries**: what was done and how far
 along it is, in percent. They load one below the other, and a bar shows the latest percentage.
 
 ![My work as a team member: an assembly's progress entries, the form for a new one, and the latest entry still deletable](images/using-my-work.png)
