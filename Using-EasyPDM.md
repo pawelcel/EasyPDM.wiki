@@ -75,6 +75,23 @@ team is taken off its assemblies too.
 
 ![An assembly's card of people working on it, the lead marked with a star](images/using-assembly-assignees.png)
 
+## My work
+
+**My work** in the main menu lists the projects you take part in — as their lead in the
+company, on their team, or assigned to one of their assemblies — and, in each, the assemblies
+assigned to you. Under each assembly you add **progress entries**: what was done and how far
+along it is, in percent. They load one below the other, and a bar shows the latest percentage.
+
+![My work as a team member: an assembly's progress entries, the form for a new one, and the latest entry still deletable](images/using-my-work.png)
+
+You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
+set by an administrator under Settings → Users → Progress entries (0 forbids deleting) — and
+only until it has been reviewed. The **project's lead** sees every assembly of the project
+that has people on it, with everyone's entries, and **accepts** an entry or adds **remarks**
+with a comment; the author gets a notification either way.
+
+![My work as the project's lead: Accept and Remarks next to each entry, an accepted one and one with remarks](images/using-my-work-lead.png)
+
 ## The model preview
 
 Above an item's properties sits a preview box with a **2D/3D** switch: 2D shows the PDF
