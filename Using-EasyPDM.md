@@ -205,12 +205,15 @@ Series/Type + Subtype list of what it supplies; a **Client** has a name, any num
 second names/trade variants, its own contacts, and its own document tree (e.g. norms) —
 separate from project files. A Project can optionally be linked to a Client — and, when
 that client has several, to one specific Name 2, after which the project selector shows
-"Project (Client, Name 2)". An administrator can make the catalogs read-only for
+"Project (Client, Name 2)". The client lists its projects, and each second name lists the
+projects filed under it, both with a jump to the project. An administrator can make the catalogs read-only for
 everyone else (see [Settings → Users](Settings#users)).
 
 ![The Materials catalog with groups and subgroups](images/using-materials.png)
 
 ![A client: its projects, contact people and its own document tree](images/using-clients.png)
+
+![A client's second name: its projects, the client's contacts and files (read-only here) and its own](images/using-client-name2.png)
 
 ## Search and the whole database
 
