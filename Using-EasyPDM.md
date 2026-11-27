@@ -47,7 +47,13 @@ client's contacts (either the client's own, or one belonging to the specific Nam
 project is linked to), with a button that shows their phone, e-mail and position without
 leaving the project.
 
-![A project's panel: properties, client and project lead, dates, main language and the languages of a multilingual project, quote and order confirmation](images/using-project.png)
+Below the lead, **people on the client's side** lists everyone else involved there, each with
+their role in the project — purchasing, quality and acceptance, commissioning on site —
+picked from the same contacts as the lead. An administrator adds them, edits a role in place
+and takes someone off; changing the project's client or Name 2 removes the people who no
+longer belong to it.
+
+![A project's panel: properties, client and project lead, the people on the client's side with their roles, dates and the languages of a multilingual project](images/using-project.png)
 
 ## The model preview
 
