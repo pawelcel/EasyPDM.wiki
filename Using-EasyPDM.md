@@ -91,7 +91,18 @@ only until it has been reviewed. The **project's lead** sees every assembly of t
 that has people on it, with everyone's entries, and **accepts** an entry or adds **remarks**
 with a comment; the author gets a notification either way.
 
-![My work as the project's lead: Accept and Remarks next to each entry, an accepted one and one with remarks](images/using-my-work-lead.png)
+![My work as the project's lead: Accept and Remarks next to each entry, and a tick by the assembly once its 100 % entry is accepted](images/using-my-work-lead.png)
+
+When the latest entry says **100 %** and the lead has accepted it, a green **tick** appears
+next to the assembly's name: the work on it is done. A newer entry takes the tick away again
+until it is reviewed too.
+
+With many assemblies the page gets long, so each one **folds** with the arrow to the left of
+its name, down to that one line with the progress bar; the button at the right of the
+project's name folds or unfolds all of the project's assemblies at once. The browser
+remembers what you folded.
+
+![My work with the project's assemblies folded to one line each](images/using-my-work-folded.png)
 
 ## The model preview
 
