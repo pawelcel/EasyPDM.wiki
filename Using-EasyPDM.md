@@ -83,7 +83,7 @@ company, on their team, or assigned to one of their assemblies — and, in each,
 assigned to you, each led by its number; click it to open the assembly in its project. Under each assembly you add **progress entries**: what was done and how far
 along it is, in percent. They load one below the other, and a bar shows the latest percentage.
 
-![My work as a team member: an assembly's progress entries, the form for a new one, and the latest entry still deletable](images/using-my-work.png)
+![My work as a team member: an assembly's progress entries with the lead's reviews, the done tick by its name, and the form for a new entry](images/using-my-work.png)
 
 You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
 set by an administrator under Settings → Users → Progress entries (0 forbids deleting) — and
