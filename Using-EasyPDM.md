@@ -118,6 +118,31 @@ browser rendering the STEP file every time the item is opened.
 For large models the upload window warns you before you confirm: exporting a STEP happens
 inside your CAD program, and for a big assembly that can take minutes.
 
+### Turning the model in 3D
+
+When the item was sent from **SolidCraft** or **FreeCAD** (EasyPDM 0.11 or later and the add-on
+from the same time), the picture has a **Turn in 3D** button in its bottom right corner, with
+the size of the 3D file next to it.
+
+![The model's picture with the "Turn in 3D" button in the corner of the preview box](images/using-model-3d-button.png)
+
+Click it and the model loads in place of the picture: drag with the left mouse button to turn
+it, with the right one to move it, and scroll to zoom. The edges are drawn as in your CAD
+program. **Back to the picture** in the same corner returns to the picture.
+
+![The same box with the model turned in 3D and the "Back to the picture" button](images/using-model-3d.png)
+
+- **Nothing heavy until you ask.** The 3D model is a light copy made by the CAD add-on when you
+  upload, not the STEP, and the server shrinks it further; it is downloaded only when you click
+  the button.
+- **It comes and goes with the STEP**, like the picture: a new upload replaces it, deleting the
+  STEP deletes it.
+- **On a weak computer** switch it off under [Settings → Appearance](Settings#appearance);
+  the picture stays.
+- **No button?** The item was sent before this existed, from SolidWorks or Inventor (no 3D yet),
+  or the server refused the file: if an administrator keeps a list of allowed file types
+  (Settings → File storage), `.glb` has to be on it.
+
 ## Watching an upload or a download
 
 While a CAD program is sending files to EasyPDM or fetching them, the app shows a list of

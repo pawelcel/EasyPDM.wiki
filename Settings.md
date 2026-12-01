@@ -16,7 +16,7 @@ with your own users and projects.
 | [Tags](#tags) | admin | every tag in the database, deleting a tag everywhere |
 | [Company](#company) | admin | company name and logo for drawing title blocks |
 | [Notifications](#notifications) | everyone | which events reach your bell |
-| [Appearance](#appearance) | everyone | light or dark theme |
+| [Appearance](#appearance) | everyone | light or dark theme, 3D view on or off |
 | [Language](#language) | everyone / admin | interface language; documentation languages and document labels (admin) |
 | [My projects](#my-projects) | everyone | the projects you can open |
 | [Author](#author) and [Support](#support) | everyone | version, licence, repository; buying the author a coffee |
@@ -170,9 +170,15 @@ of its own, per person.
 
 ## Appearance
 
-![Settings → Appearance](images/settings-appearance.png)
+![Settings → Appearance: the theme and the 3D view](images/settings-appearance.png)
 
-Light or dark theme, remembered in this browser.
+- **Theme:** light or dark.
+- **3D view:** **On** shows the "Turn in 3D" button on a model's picture
+  ([Using EasyPDM → Turning the model in 3D](Using-EasyPDM#turning-the-model-in-3d)); **Picture
+  only** hides it, for a computer whose graphics card or memory struggles with it. The picture of
+  the model stays either way.
+
+Both are remembered in this browser only, so each computer can have its own.
 
 ---
 
