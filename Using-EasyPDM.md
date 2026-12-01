@@ -232,7 +232,7 @@ inside your CAD program, and for a big assembly that can take minutes.
 
 #### Turning the model in 3D
 
-When the item was sent from **SolidCraft** or **FreeCAD** (EasyPDM 26.12.1 or later and the add-on
+When the item was sent from **SolidCraft**, **FreeCAD** or (with the add-in release after 0.9.2) **SolidWorks** (EasyPDM 26.12.1 or later and the add-on
 from the same time), the picture has a **Turn in 3D** button in its bottom right corner, with
 the size of the 3D file next to it.
 
@@ -251,7 +251,7 @@ program. **Back to the picture** in the same corner returns to the picture.
   STEP deletes it.
 - **On a weak computer** switch it off under [Settings → Appearance](Settings#appearance);
   the picture stays.
-- **No button?** The item was sent before this existed, from SolidWorks or Inventor (no 3D yet),
+- **No button?** The item was sent before this existed, from Inventor (no 3D), from SolidWorks before the add-in sent 3D models,
   or the server refused the file: if an administrator keeps a list of allowed file types
   (Settings → File storage), `.glb` has to be on it.
 
