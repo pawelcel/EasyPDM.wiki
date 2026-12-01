@@ -81,9 +81,28 @@ team is taken off its assemblies too.
 **My work** in the main menu lists the projects you take part in — as their lead in the
 company, on their team, or assigned to one of their assemblies — and, in each, the assemblies
 assigned to you, each led by its number; click it to open the assembly in its project. Under each assembly you add **progress entries**: what was done and how far
-along it is, in percent. They load one below the other, and a bar shows the latest percentage.
+along it is, in percent. They load one below the other, and a bar shows how far the whole
+assembly is.
 
-![My work as a team member: an assembly's progress entries with the lead's reviews, the done tick by its name, and the form for a new entry](images/using-my-work.png)
+![My work as a team member: the assembly's milestones as steps, entries per milestone with the lead's reviews, and the form for a new entry](images/using-my-work.png)
+
+### Milestones
+
+With **milestones** on (they are by default; an administrator sets them under
+[Settings → Milestones](Settings#milestones)), every assembly goes through the same stages in
+order — to start with **Agreements, 3D model, 2D drawings, Documentation**. They show as steps
+under the assembly's name, each with its own percentage; the **current** one is highlighted,
+and one finished and accepted gets a tick.
+
+- **An entry is about one milestone** — the current one, picked for you in the list next to
+  the text (choose another to correct an earlier one). Each entry shows which milestone it is
+  about.
+- **The bar is the whole assembly:** the mean over its milestones, so 50 % of the first of
+  four is 12.5 % overall. A milestone reported at 100 % hands over to the next one.
+- **Not applicable**, next to "Current milestone", skips a milestone that does not apply to
+  this assembly — it leaves the mean and the next one becomes current. A skipped milestone is
+  struck through; click it to bring it back. Anyone assigned to the assembly and the project's
+  lead can do both.
 
 You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
 set by an administrator under Settings → Users → Progress entries (0 forbids deleting) — and
@@ -93,9 +112,10 @@ with a comment; the author gets a notification either way.
 
 ![My work as the project's lead: Accept and Remarks next to each entry, and a tick by the assembly once its 100 % entry is accepted](images/using-my-work-lead.png)
 
-When the latest entry says **100 %** and the lead has accepted it, a green **tick** appears
-next to the assembly's name: the work on it is done. A newer entry takes the tick away again
-until it is reviewed too.
+When the work is finished and accepted, a green **tick** appears next to the assembly's name:
+with milestones, every milestone that applies has its latest entry at **100 %** accepted by the
+lead; without them, the latest entry says 100 % and is accepted. A newer entry takes the tick
+away again until it is reviewed too.
 
 With many assemblies the page gets long, so each one **folds** with the arrow to the left of
 its name, down to that one line with the progress bar; the button at the right of the

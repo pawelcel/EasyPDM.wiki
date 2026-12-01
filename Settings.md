@@ -14,6 +14,7 @@ with your own users and projects.
 | [Logs](#logs) | admin | the server's log, day by day |
 | [Numbering](#numbering) | admin | number prefixes, zero padding, the name in record names, rewinding the sequence |
 | [Tags](#tags) | admin | every tag in the database, deleting a tag everywhere |
+| [Milestones](#milestones) | admin | the stages of an assembly's work in My work, on or off |
 | [Company](#company) | admin | company name and logo for drawing title blocks |
 | [Notifications](#notifications) | everyone | which events reach your bell |
 | [Appearance](#appearance) | everyone | light or dark theme, 3D view on or off |
@@ -143,6 +144,24 @@ Every tag used in the database, with how many items carry it. Search them, show 
 the unused ones, and delete a tag — it disappears from every item at once (released ones
 included), from the suggestions and from the Whole database filter. The confirmation says
 how many items it is on.
+
+---
+
+## Milestones
+
+![Settings → Milestones: switched on, the four stages in order, a name in each language](images/settings-milestones.png)
+
+The stages every assembly's work goes through in
+[My work](Using-EasyPDM#milestones), in the order they are done.
+
+- **On / Off.** Off, My work goes back to one percentage per assembly; the list is kept and
+  can still be edited.
+- **A name in every interface language** (Polski, English, Deutsch): everyone sees the
+  milestone in their own language, or in another when it has none. A name is saved when you
+  leave the field.
+- **Drag a row** by its handle to change the order; **the empty row at the bottom** adds a
+  milestone at the end; the bin deletes one. Entries already written about a deleted milestone
+  stay in the history but no longer count towards progress.
 
 ---
 
