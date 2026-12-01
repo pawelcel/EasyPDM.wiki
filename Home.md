@@ -50,6 +50,7 @@ On YouTube, [the whole playlist](https://www.youtube.com/playlist?list=PLe2vSF7-
 7. [PDM → Drawing — the title block fills itself in](https://youtu.be/ZJiMQNJRsB0)
 8. [BOM and documentation — the bill of materials nobody retypes](https://youtu.be/mJW8TSQ7EpU)
 9. [Client — who you design for](https://youtu.be/hkTmkpIT-MA)
+10. [Client verification and My work — who signed off, who does what](https://youtu.be/cAq8tcFrdJ8)
 
 ## Where to go next
 
