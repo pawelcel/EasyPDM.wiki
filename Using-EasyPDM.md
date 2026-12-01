@@ -232,7 +232,7 @@ inside your CAD program, and for a big assembly that can take minutes.
 
 #### Turning the model in 3D
 
-When the item was sent from **SolidCraft** or **FreeCAD** (EasyPDM 0.11 or later and the add-on
+When the item was sent from **SolidCraft** or **FreeCAD** (EasyPDM 26.12 or later and the add-on
 from the same time), the picture has a **Turn in 3D** button in its bottom right corner, with
 the size of the 3D file next to it.
 

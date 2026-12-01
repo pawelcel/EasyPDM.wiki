@@ -94,7 +94,7 @@ file: CAD macro uploads, attachments, project and client documents. An oversized
 is stopped before it is written to disk.
 "Add the types the CAD macros use" fills in what the CAD integrations send (`.fcstd`,
 `.sldprt`, `.sldasm`, `.slddrw`, `.ipt`, `.iam`, `.idw`, `.dwg`, `.sc` for SolidCraft (from
-EasyPDM 0.9.2; add it by hand before), `.step`, `.stp`, `.pdf`, `.png`, and from EasyPDM 0.11 `.glb` for the 3D view),
+EasyPDM 0.9.2; add it by hand before), `.step`, `.stp`, `.pdf`, `.png`, and from EasyPDM 26.12 `.glb` for the 3D view),
 and the page warns while one of them is missing, as in the screenshot — a list that
 forgets `.png` would quietly break every macro's preview image.
 
