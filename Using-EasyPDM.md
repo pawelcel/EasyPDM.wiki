@@ -3,7 +3,20 @@
 The day-to-day browser workflow — projects, item kinds, statuses, locking, BOM, and
 search.
 
-## Projects and structure
+## Contents
+
+- [Projects](#projects) — [Projects and structure](#projects-and-structure) · [Order documents and who runs the project](#order-documents-and-who-runs-the-project) · [People in the company and who works on an assembly](#people-in-the-company-and-who-works-on-an-assembly)
+- [Items](#items) — [Parts and Assemblies — kinds and properties](#parts-and-assemblies--kinds-and-properties) · [Processes](#processes) · [Documentation in several languages](#documentation-in-several-languages) · [Status and revisions](#status-and-revisions) · [Client verification](#client-verification) · [Who's editing — item locking](#whos-editing--item-locking) · [Bill of materials (BOM)](#bill-of-materials-bom) · [The model preview](#the-model-preview)
+- [My work](#my-work) — [Milestones](#milestones) · [Reviews and the done tick](#reviews-deleting-an-entry-and-the-done-tick) · [Folding](#folding-assemblies)
+- [Working with CAD and documentation](#working-with-cad-and-documentation) — [Watching an upload or a download](#watching-an-upload-or-a-download) · [Downloadable documentation](#downloadable-documentation)
+- [Catalogs and search](#catalogs-and-search) — [Materials, Manufacturers and Clients](#materials-manufacturers-and-clients) · [Search and the whole database](#search-and-the-whole-database)
+- [Notifications and accounts](#notifications-and-accounts) — [Notifications](#notifications) · [Accounts and access](#accounts-and-access)
+
+## Projects
+
+A project holds the items, the people on both sides and the order documents.
+
+### Projects and structure
 
 Every project has a tree: **Folders** (plain containers), **Parts and Assemblies**
 (have a number/status/revision), and **Other files** (any document with no structure of
@@ -33,7 +46,7 @@ A project itself can also be deleted (administrator only) — this does **not** 
 its Parts/Assemblies: they become project-less and stay fully intact, reachable
 afterward through "Whole database".
 
-## Order documents and who runs the project
+### Order documents and who runs the project
 
 Next to the project's own properties sit the documents that come with the job: a **quote**
 and an **order confirmation** each have their own slot, plus an open category for
@@ -55,7 +68,7 @@ someone off; changing the project's client or Name 2 removes the people who no l
 
 ![The project's order documents and, below them, the people on the client's side: the project lead and the others with their roles](images/using-project-people.png)
 
-## People in the company and who works on an assembly
+### People in the company and who works on an assembly
 
 The company's side has a card of its own below the client's: the **project lead in the
 company**, picked among EasyPDM users, and the **people taking part**, each with a role
@@ -76,104 +89,11 @@ team is taken off its assemblies too.
 
 ![An assembly's card of people working on it, the lead marked with a star](images/using-assembly-assignees.png)
 
-## My work
+## Items
 
-**My work** in the main menu lists the projects you take part in — as their lead in the
-company, on their team, or assigned to one of their assemblies — and, in each, the assemblies
-assigned to you, each led by its number; click it to open the assembly in its project. Under each assembly you add **progress entries**: what was done and how far
-along it is, in percent. They load one below the other, and a bar shows how far the whole
-assembly is.
+Parts, assemblies and files: what they carry, how they move through statuses and how they are shown.
 
-![My work as a team member: the assembly's milestones as steps, entries per milestone with the lead's reviews, and the form for a new entry](images/using-my-work.png)
-
-### Milestones
-
-With **milestones** on (they are by default; an administrator sets them under
-[Settings → Milestones](Settings#milestones)), every assembly goes through the same stages in
-order — to start with **Agreements, 3D model, 2D drawings, Documentation**. They show as steps
-under the assembly's name, each with its own percentage; the **current** one is highlighted,
-and one finished and accepted gets a tick.
-
-- **An entry is about one milestone** — the current one, picked for you in the list next to
-  the text (choose another to correct an earlier one). Each entry shows which milestone it is
-  about.
-- **The bar is the whole assembly:** the mean over its milestones, so 50 % of the first of
-  four is 12.5 % overall. A milestone reported at 100 % hands over to the next one.
-- **Not applicable**, next to "Current milestone", skips a milestone that does not apply to
-  this assembly — it leaves the mean and the next one becomes current. A skipped milestone is
-  struck through; click it to bring it back. Anyone assigned to the assembly and the project's
-  lead can do both.
-
-You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
-set by an administrator under Settings → Users → Progress entries (0 forbids deleting) — and
-only until it has been reviewed. The **project's lead** sees every assembly of the project
-that has people on it, with everyone's entries, and **accepts** an entry or adds **remarks**
-with a comment; the author gets a notification either way.
-
-![My work as the project's lead: Accept and Remarks next to each entry, and a tick by the assembly once its 100 % entry is accepted](images/using-my-work-lead.png)
-
-When the work is finished and accepted, a green **tick** appears next to the assembly's name:
-with milestones, every milestone that applies has its latest entry at **100 %** accepted by the
-lead; without them, the latest entry says 100 % and is accepted. A newer entry takes the tick
-away again until it is reviewed too.
-
-With many assemblies the page gets long, so each one **folds** with the arrow to the left of
-its name, down to that one line with the progress bar; the button at the right of the
-project's name folds or unfolds all of the project's assemblies at once. The browser
-remembers what you folded.
-
-![My work with the project's assemblies folded to one line each](images/using-my-work-folded.png)
-
-## The model preview
-
-Above an item's properties sits a preview box with a **2D/3D** switch: 2D shows the PDF
-drawing, 3D shows a **picture of the model** that the CAD add-on or macro takes when you
-upload. It is taken once, on the machine that already has the model open, instead of the
-browser rendering the STEP file every time the item is opened.
-
-- **The picture comes with the STEP.** If you clear "Export and upload STEP model" in the
-  upload window, there is no picture either, and the box tells you so.
-- **Deleting the STEP deletes the picture.** It only ever depicted that model.
-
-For large models the upload window warns you before you confirm: exporting a STEP happens
-inside your CAD program, and for a big assembly that can take minutes.
-
-### Turning the model in 3D
-
-When the item was sent from **SolidCraft** or **FreeCAD** (EasyPDM 0.11 or later and the add-on
-from the same time), the picture has a **Turn in 3D** button in its bottom right corner, with
-the size of the 3D file next to it.
-
-![The model's picture with the "Turn in 3D" button in the corner of the preview box](images/using-model-3d-button.png)
-
-Click it and the model loads in place of the picture: drag with the left mouse button to turn
-it, with the right one to move it, and scroll to zoom. The edges are drawn as in your CAD
-program. **Back to the picture** in the same corner returns to the picture.
-
-![The same box with the model turned in 3D and the "Back to the picture" button](images/using-model-3d.png)
-
-- **Nothing heavy until you ask.** The 3D model is a light copy made by the CAD add-on when you
-  upload, not the STEP, and the server shrinks it further; it is downloaded only when you click
-  the button.
-- **It comes and goes with the STEP**, like the picture: a new upload replaces it, deleting the
-  STEP deletes it.
-- **On a weak computer** switch it off under [Settings → Appearance](Settings#appearance);
-  the picture stays.
-- **No button?** The item was sent before this existed, from SolidWorks or Inventor (no 3D yet),
-  or the server refused the file: if an administrator keeps a list of allowed file types
-  (Settings → File storage), `.glb` has to be on it.
-
-## Watching an upload or a download
-
-While a CAD program is sending files to EasyPDM or fetching them, the app shows a list of
-those files on the right. Each one is ticked off as it completes, the one in progress spins,
-and a counter says "3 of 7"; a failure is marked in red and the rest carries on. An
-assembly's list is laid out like its tree, and a finished sub-assembly folds into one line
-with a "+N" count. **Cancel** stops the rest of the transfer after the file already on its
-way; whatever has gone through stays, and the notifications get a report of how far it got.
-It works the same from every CAD program, in both directions.
-
-## Parts and Assemblies — kinds and properties
+### Parts and Assemblies — kinds and properties
 
 A Part has one of four kinds, each with a different set of fields:
 
@@ -190,7 +110,7 @@ CAD macros fill it in together with the material) and any custom properties.
 
 ![An item's panel: kind, name with its translations button, material, tags, mass and processes](images/item-panel.png)
 
-## Processes
+### Processes
 
 What is done to a part or assembly — laser cutting, bending, welding, hardening, painting —
 comes from the **Processes** catalog, each entry with a description and whether it applies
@@ -203,7 +123,7 @@ item is in progress.
 
 ![The Processes catalog: each process with its description and whether it applies to parts, assemblies or both](images/using-processes.png)
 
-## Documentation in several languages
+### Documentation in several languages
 
 The interface language (what *you* read) and the documentation language (what the
 *project's documents* are written in) are separate. Settings → Language holds the
@@ -217,7 +137,7 @@ language too (see [Settings → Language](Settings#language)).
 
 ![A process's translations: the default documentation language on top, any other language picked below](images/using-process-translations.png)
 
-## Status and revisions
+### Status and revisions
 
 Parts/Assemblies move through four statuses: **in progress → under review → released**,
 plus **→ cancelled** from released (for an item that turns out not to be needed). In
@@ -251,7 +171,7 @@ Sending a released item back to work asks for a short comment on what changes in
 
 ![The status change dialog when a released item goes back to "In progress": the revision goes from B to C, with an optional comment](images/using-revision-dialog.png)
 
-## Client verification
+### Client verification
 
 Once a Part/Assembly is **released**, a "Client verification" button in the toolbar opens
 the running record of what the client said about it. Each entry carries a result —
@@ -273,7 +193,7 @@ is now.
 
 ![The client verification window: a new entry with a comment, an attachment and a result, and the history below — "Needs work", then "Verified" with the client's e-mail attached](images/using-client-verification.png)
 
-## Who's editing — item locking
+### Who's editing — item locking
 
 The creator of a Part/Assembly immediately becomes its owner, and the item is locked —
 only the owner can edit its properties while the lock lasts (not even an administrator
@@ -281,7 +201,7 @@ bypasses this, though an administrator can take over or release someone else's l
 change status, e.g. when a coworker is away). Lock icon colors in the tree: green —
 locked by you, yellow — by someone else, open — released.
 
-## Bill of materials (BOM)
+### Bill of materials (BOM)
 
 An Assembly lists its components: position, name, quantity, material, norm,
 manufacturer, order numbers — including nested assemblies' components. Position order
@@ -296,7 +216,127 @@ Further down the panel come the item's attachments — each with its date, size 
 
 ![A part's price with who entered it, its CAD file and other attachments with who uploaded them, where it is used, and its history](images/using-history.png)
 
-## Materials, Manufacturers and Clients
+### The model preview
+
+Above an item's properties sits a preview box with a **2D/3D** switch: 2D shows the PDF
+drawing, 3D shows a **picture of the model** that the CAD add-on or macro takes when you
+upload. It is taken once, on the machine that already has the model open, instead of the
+browser rendering the STEP file every time the item is opened.
+
+- **The picture comes with the STEP.** If you clear "Export and upload STEP model" in the
+  upload window, there is no picture either, and the box tells you so.
+- **Deleting the STEP deletes the picture.** It only ever depicted that model.
+
+For large models the upload window warns you before you confirm: exporting a STEP happens
+inside your CAD program, and for a big assembly that can take minutes.
+
+#### Turning the model in 3D
+
+When the item was sent from **SolidCraft** or **FreeCAD** (EasyPDM 0.11 or later and the add-on
+from the same time), the picture has a **Turn in 3D** button in its bottom right corner, with
+the size of the 3D file next to it.
+
+![The model's picture with the "Turn in 3D" button in the corner of the preview box](images/using-model-3d-button.png)
+
+Click it and the model loads in place of the picture: drag with the left mouse button to turn
+it, with the right one to move it, and scroll to zoom. The edges are drawn as in your CAD
+program. **Back to the picture** in the same corner returns to the picture.
+
+![The same box with the model turned in 3D and the "Back to the picture" button](images/using-model-3d.png)
+
+- **Nothing heavy until you ask.** The 3D model is a light copy made by the CAD add-on when you
+  upload, not the STEP, and the server shrinks it further; it is downloaded only when you click
+  the button.
+- **It comes and goes with the STEP**, like the picture: a new upload replaces it, deleting the
+  STEP deletes it.
+- **On a weak computer** switch it off under [Settings → Appearance](Settings#appearance);
+  the picture stays.
+- **No button?** The item was sent before this existed, from SolidWorks or Inventor (no 3D yet),
+  or the server refused the file: if an administrator keeps a list of allowed file types
+  (Settings → File storage), `.glb` has to be on it.
+
+## My work
+
+**My work** in the main menu lists the projects you take part in — as their lead in the
+company, on their team, or assigned to one of their assemblies — and, in each, the assemblies
+assigned to you, each led by its number; click it to open the assembly in its project. Under each assembly you add **progress entries**: what was done and how far
+along it is, in percent. They load one below the other, and a bar shows how far the whole
+assembly is.
+
+![My work as a team member: the assembly's milestones as steps, entries per milestone with the lead's reviews, and the form for a new entry](images/using-my-work.png)
+
+### Milestones
+
+With **milestones** on (they are by default; an administrator sets them under
+[Settings → Milestones](Settings#milestones)), every assembly goes through the same stages in
+order — to start with **Agreements, 3D model, 2D drawings, Documentation**. They show as steps
+under the assembly's name, each with its own percentage; the **current** one is highlighted,
+and one finished and accepted gets a tick. Their names are in the project's main language
+(translations are set with the milestones).
+
+- **An entry is about one milestone** — the current one, picked for you in the list next to
+  the text (choose another to correct an earlier one). Each entry shows which milestone it is
+  about.
+- **The bar is the whole assembly:** the mean over its milestones, so 50 % of the first of
+  four is 12.5 % overall. A milestone reported at 100 % hands over to the next one.
+- **Not applicable**, next to "Current milestone", skips a milestone that does not apply to
+  this assembly — it leaves the mean and the next one becomes current. A skipped milestone is
+  struck through; click it to bring it back. Anyone assigned to the assembly and the project's
+  lead can do both.
+
+### Reviews, deleting an entry and the done tick
+
+You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
+set by an administrator under Settings → Users → Progress entries (0 forbids deleting) — and
+only until it has been reviewed. The **project's lead** sees every assembly of the project
+that has people on it, with everyone's entries, and **accepts** an entry or adds **remarks**
+with a comment; the author gets a notification either way.
+
+![My work as the project's lead: Accept and Remarks next to each entry, and a tick by the assembly once its 100 % entry is accepted](images/using-my-work-lead.png)
+
+When the work is finished and accepted, a green **tick** appears next to the assembly's name:
+with milestones, every milestone that applies has its latest entry at **100 %** accepted by the
+lead; without them, the latest entry says 100 % and is accepted. A newer entry takes the tick
+away again until it is reviewed too.
+
+### Folding assemblies
+
+With many assemblies the page gets long, so each one **folds** with the arrow to the left of
+its name, down to that one line with the progress bar; the button at the right of the
+project's name folds or unfolds all of the project's assemblies at once. The browser
+remembers what you folded.
+
+![My work with the project's assemblies folded to one line each](images/using-my-work-folded.png)
+
+## Working with CAD and documentation
+
+### Watching an upload or a download
+
+While a CAD program is sending files to EasyPDM or fetching them, the app shows a list of
+those files on the right. Each one is ticked off as it completes, the one in progress spins,
+and a counter says "3 of 7"; a failure is marked in red and the rest carries on. An
+assembly's list is laid out like its tree, and a finished sub-assembly folds into one line
+with a "+N" count. **Cancel** stops the rest of the transfer after the file already on its
+way; whatever has gone through stays, and the notifications get a report of how far it got.
+It works the same from every CAD program, in both directions.
+
+### Downloadable documentation
+
+From a Project, Assembly, or Part you can download the complete set of attached files
+as a ZIP, choosing which file extensions to include — handy for sending a full set of
+drawings to a client. For an assembly the dialog also offers its **BOM** and **aggregated
+BOM** (the same CSV files as under the BOM list), packed into the same ZIP.
+
+The archive is named after what it came from and the day: an item's number, name and
+revision as in its CAD file names, or the project's name, then the date as year-month-day —
+e.g. `5(Assembly).A 2026-11-25.zip` — so several downloads don't get mixed up. All files are
+on one level inside it.
+
+![Download documentation: pick which file types go into the ZIP](images/using-documentation.png)
+
+## Catalogs and search
+
+### Materials, Manufacturers and Clients
 
 Company-wide catalogs (main menu tabs) you pick from instead of typing by hand: a
 **Material** has a name and group/subgroup; a **Process** has a description and
@@ -315,7 +355,7 @@ everyone else (see [Settings → Users](Settings#users)).
 
 ![A client's second name: its projects, the client's contacts and files (read-only here) and its own](images/using-client-name2.png)
 
-## Search and the whole database
+### Search and the whole database
 
 The **Whole database** tab searches all items regardless of project — by name, number,
 tags, kind. Filters can be saved for reuse.
@@ -327,21 +367,9 @@ under [Settings → Tags](Settings#tags).
 
 ![Whole database: every item from every project, with filters by type, kind, manufacturer, client and tags](images/using-database.png)
 
-## Downloadable documentation
+## Notifications and accounts
 
-From a Project, Assembly, or Part you can download the complete set of attached files
-as a ZIP, choosing which file extensions to include — handy for sending a full set of
-drawings to a client. For an assembly the dialog also offers its **BOM** and **aggregated
-BOM** (the same CSV files as under the BOM list), packed into the same ZIP.
-
-The archive is named after what it came from and the day: an item's number, name and
-revision as in its CAD file names, or the project's name, then the date as year-month-day —
-e.g. `5(Assembly).A 2026-11-25.zip` — so several downloads don't get mixed up. All files are
-on one level inside it.
-
-![Download documentation: pick which file types go into the ZIP](images/using-documentation.png)
-
-## Notifications
+### Notifications
 
 A bell icon shows events needing your attention: items awaiting review, revisions, a
 client verification result on something you created, the report of a finished upload or
@@ -351,7 +379,7 @@ Settings → Notifications.
 
 ![The notifications list under the bell icon](images/using-notifications.png)
 
-## Accounts and access
+### Accounts and access
 
 Two roles: **administrator** (full access, all projects, account/server settings) and
 **user** (only assigned projects). Every account has a first and last name — they go into

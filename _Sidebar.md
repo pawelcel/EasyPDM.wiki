@@ -3,9 +3,17 @@
 - [Home](Home)
 - [Installation](Installation)
 - [Using EasyPDM](Using-EasyPDM)
+  - [Projects](Using-EasyPDM#projects)
+  - [Items](Using-EasyPDM#items)
+  - [My work](Using-EasyPDM#my-work)
+  - [CAD and documentation](Using-EasyPDM#working-with-cad-and-documentation)
+  - [Catalogs and search](Using-EasyPDM#catalogs-and-search)
+  - [Notifications and accounts](Using-EasyPDM#notifications-and-accounts)
 - [CAD Integrations](CAD-Integrations)
   - [Where the drawing sheets are](CAD-Integrations#where-the-sheets-are)
 - [Settings](Settings)
+  - [For administrators](Settings#for-administrators)
+  - [For everyone](Settings#for-everyone)
 - [Technical Overview](Technical-Overview)
 
 **Elsewhere**

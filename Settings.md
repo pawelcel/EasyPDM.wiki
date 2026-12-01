@@ -22,13 +22,17 @@ with your own users and projects.
 | [My projects](#my-projects) | everyone | the projects you can open |
 | [Author](#author) and [Support](#support) | everyone | version, licence, repository; buying the author a coffee |
 
----
+## For administrators
 
-## Users
+Seen only by administrators.
+
+### Users
 
 ![Settings → Users](images/settings-users.png)
 
-**Accounts.** "+ Add user" asks for a login, a password (at least 8 characters), a display
+#### Accounts
+
+"+ Add user" asks for a login, a password (at least 8 characters), a display
 name, **first and last name** and an optional e-mail. First and last name are required
 because they go into the "drawn by" and "approved by" fields of drawing title blocks; an
 older account without them is marked in yellow until someone fills them in. Each row has:
@@ -41,19 +45,27 @@ older account without them is marked in yellow until someone fills them in. Each
 - the **bin** — delete the account. The last administrator can be neither deleted nor
   demoted, so the server always keeps one.
 
-**Project access.** Pick a project, then tick the users who should see it. Administrators
+#### Project access
+
+Pick a project, then tick the users who should see it. Administrators
 always see every project.
 
-**Releasing items.** Off by default. When on, only an administrator can set the
+#### Releasing items
+
+Off by default. When on, only an administrator can set the
 "Released" status: an author sends an item for review and someone with the rights
 releases it. Other users see the Release button greyed out with an explanation, and the
 server refuses the change from a CAD macro too. Items already released stay released.
 
-**Editing catalogs.** Off by default. When on, Materials, Processes, Manufacturers and
+#### Editing catalogs
+
+Off by default. When on, Materials, Processes, Manufacturers and
 Clients are changed only by an administrator; everyone else still browses them and picks
 from them when describing items.
 
-**Logged-in CAD macros.** Every macro login (FreeCAD, SolidWorks, Inventor, the EasyPDM
+#### Logged-in CAD macros
+
+Every macro login (FreeCAD, SolidWorks, Inventor, the EasyPDM
 add-ons and companion — also those signed in through the browser, see
 [CAD Integrations](CAD-Integrations#logging-in-through-the-browser)) gets its own token,
 separate from the browser, valid for a year. The list shows which macro, whose it
@@ -62,17 +74,19 @@ next operation it opens the browser sign-in again (on servers before 0.9: asks f
 password). Changing a user's password signs out all of
 their macros.
 
----
-
-## File storage
+### File storage
 
 ![Settings → File storage](images/settings-storage.png)
 
-**Current location / New location.** The folder on the server where attachments and CAD
+#### Current location / New location
+
+The folder on the server where attachments and CAD
 files are kept, with how many files and how much space. "Change location" moves it; you
 choose whether the existing files are moved along or stay where they are.
 
-**Allowed file types.** With an empty list the server accepts every file, as it always
+#### Allowed file types
+
+With an empty list the server accepts every file, as it always
 has. Once you add extensions, it accepts **only those types**, each with its own size
 limit in MB (empty = no limit) — a CAD assembly can be allowed 1000 MB while a PDF gets
 50. A file of any other type, or over its limit, is refused in every place that stores a
@@ -80,29 +94,35 @@ file: CAD macro uploads, attachments, project and client documents. An oversized
 is stopped before it is written to disk.
 "Add the types the CAD macros use" fills in what the CAD integrations send (`.fcstd`,
 `.sldprt`, `.sldasm`, `.slddrw`, `.ipt`, `.iam`, `.idw`, `.dwg`, `.sc` for SolidCraft (from
-EasyPDM 0.9.2; add it by hand before), `.step`, `.stp`, `.pdf`, `.png`),
+EasyPDM 0.9.2; add it by hand before), `.step`, `.stp`, `.pdf`, `.png`, and from EasyPDM 0.11 `.glb` for the 3D view),
 and the page warns while one of them is missing, as in the screenshot — a list that
 forgets `.png` would quietly break every macro's preview image.
 
-**Backup.** "Download backup" gives one ZIP with the database and the whole file storage.
+#### Backup
 
-**Restore from backup.** Upload such a ZIP to replace the current database and files.
+"Download backup" gives one ZIP with the database and the whole file storage.
+
+#### Restore from backup
+
+Upload such a ZIP to replace the current database and files.
 This overwrites everything and cannot be undone. A backup made on another server finds
 its files in this server's storage location and brings its database up to date on the
 spot. "Replace files despite database restore errors" is the escape hatch for a partly
 broken backup.
 
-**Automatic backup.** Daily, weekly (pick the day) or monthly (pick the day of the month),
+#### Automatic backup
+
+Daily, weekly (pick the day) or monthly (pick the day of the month),
 at a chosen time, keeping the last *N* backups.
 
-**Danger zone.** Deletes chosen categories of data for good — the whole database or
+#### Danger zone
+
+Deletes chosen categories of data for good — the whole database or
 projects, materials, manufacturers, clients, processes and the company profile — with
 their files on disk. User accounts and server settings always stay. Meant for starting
 from a clean slate after testing; download a backup first if in doubt.
 
----
-
-## Logs
+### Logs
 
 ![Settings → Logs](images/settings-logs.png)
 
@@ -110,33 +130,37 @@ The server writes one log file per day. Pick the **day**, narrow it down with **
 lines**, **Refresh** to see new lines, or **Download full file** to send it to someone.
 The first place to look when an upload or a macro does something unexpected.
 
----
-
-## Numbering
+### Numbering
 
 ![Settings → Numbering](images/settings-naming.png)
 
-**Prefixes.** A letter (or a few) put in front of the number of newly created items of
+#### Prefixes
+
+A letter (or a few) put in front of the number of newly created items of
 each kind — e.g. `C` for manufactured parts gives `C12`. Purchased and client assemblies
 share the prefix of the matching part kind; manufactured assemblies have their own.
 Changing a prefix never touches existing items: theirs was frozen when they were created,
 because it is part of their file names.
 
-**Zero padding.** Pads numbers to a fixed width (`0012` instead of `12`). Like the prefix,
+#### Zero padding
+
+Pads numbers to a fixed width (`0012` instead of `12`). Like the prefix,
 it applies only to items created after the change.
 
-**Item name in the record name.** On: a record reads `number(name)`, e.g. `C0012(Bracket)`,
+#### Item name in the record name
+
+On: a record reads `number(name)`, e.g. `C0012(Bracket)`,
 and that is the name the CAD macros give the file. Off: just `C0012`, and the name lives
 only in the item's properties. Again, only for items created afterwards.
 
-**Numbering rewind.** Sets the number the next item will get — possible only when no
+#### Numbering rewind
+
+Sets the number the next item will get — possible only when no
 existing item has that number or a higher one, typically to reclaim the numbers left by
 deleted test items. The line above the field shows the next number and the highest one in
 use.
 
----
-
-## Tags
+### Tags
 
 ![Settings → Tags](images/settings-tags.png)
 
@@ -145,27 +169,36 @@ the unused ones, and delete a tag — it disappears from every item at once (rel
 included), from the suggestions and from the Whole database filter. The confirmation says
 how many items it is on.
 
----
+### Milestones
 
-## Milestones
-
-![Settings → Milestones: switched on, the four stages in order, a name in each language](images/settings-milestones.png)
+![Settings → Milestones: switched on, the four stages in order, each with its translations](images/settings-milestones.png)
 
 The stages every assembly's work goes through in
 [My work](Using-EasyPDM#milestones), in the order they are done.
 
-- **On / Off.** Off, My work goes back to one percentage per assembly; the list is kept and
-  can still be edited.
-- **A name in every interface language** (Polski, English, Deutsch): everyone sees the
-  milestone in their own language, or in another when it has none. A name is saved when you
-  leave the field.
-- **Drag a row** by its handle to change the order; **the empty row at the bottom** adds a
-  milestone at the end; the bin deletes one. Entries already written about a deleted milestone
-  stay in the history but no longer count towards progress.
+#### On / Off
 
----
+Off, My work goes back to one percentage per assembly; the list is kept and can
+still be edited.
 
-## Company
+#### Names and translations
+
+A milestone is named in the default documentation language
+(Settings → [Language](#language)); the field saves when you leave it. The button next to it
+shows how many of the other documentation languages have a translation and opens them, one
+language at a time, as for processes. My work shows each project's milestones in **that
+project's main language**, or in the default language where a translation is missing. A
+documentation language cannot be deleted while a milestone has its only name in it.
+
+![The translations of a milestone: its name in the default language and one other language picked from the list](images/settings-milestones-translations.png)
+
+#### Order, adding, deleting
+
+Drag a row by its handle to change the order; the empty row at the
+bottom adds a milestone at the end; the bin deletes one. Entries already written about a
+deleted milestone stay in the history but no longer count towards progress.
+
+### Company
 
 ![Settings → Company](images/settings-company.png)
 
@@ -175,7 +208,11 @@ transparent background) that the CAD macros put into the drawing title block. Se
 
 ---
 
-## Notifications
+## For everyone
+
+Every user has these; Language has an administrator part.
+
+### Notifications
 
 ![Settings → Notifications](images/settings-notifications.png)
 
@@ -185,9 +222,7 @@ project deleted, your password changed by an administrator, the report after a C
 run, and — for administrators — low disk space on the file storage. Each one is a switch
 of its own, per person.
 
----
-
-## Appearance
+### Appearance
 
 ![Settings → Appearance: the theme and the 3D view](images/settings-appearance.png)
 
@@ -199,13 +234,13 @@ of its own, per person.
 
 Both are remembered in this browser only, so each computer can have its own.
 
----
-
-## Language
+### Language
 
 ![Settings → Language](images/settings-language.png)
 
-**Interface language.** English, Polish or German for the application itself, remembered
+#### Interface language
+
+English, Polish or German for the application itself, remembered
 in this browser. Everyone chooses their own. (Messages coming from the server are in
 English whatever you pick.)
 
@@ -213,39 +248,41 @@ The rest of the page is for administrators. It is about the language **documenta
 written in, which is separate from the interface language — a Polish engineer can work in
 a Polish interface on a project documented in English.
 
-**Default documentation language.** The language a new project's documentation is in
+#### Default documentation language
+
+The language a new project's documentation is in
 unless chosen otherwise.
 
-**Documentation languages.** The languages your company documents in: a full name and a
+#### Documentation languages
+
+The languages your company documents in: a full name and a
 code of 1–3 capital letters (`EN`, `PL`, `DE`, …). English and Polish come built in. A
 project picks its main language from this list and, if it is multilingual, which other
 languages it carries; process names and descriptions and item names then get translations
 in those languages.
 
-**Labels in documents.** The labels EasyPDM writes into the documents it produces, per
+#### Labels in documents
+
+The labels EasyPDM writes into the documents it produces, per
 documentation language: the column headers of the **BOM CSV export** and the fields of the
 **drawing title block** (Drawn by, Approved by, Drawing number, the processes and revision
 table headers…). English, Polish and German are built in; an empty field means the built-in
 label (shown in grey), and any other language starts from English. A document always uses
 its project's main language.
 
----
-
-## My projects
+### My projects
 
 ![Settings → My projects](images/settings-myProjects.png)
 
 The projects you have access to. The section is named after you.
 
----
-
-## Author
+### Author
 
 ![Settings → Author](images/settings-author.png)
 
 The version running on the server, the licence (MIT) and a link to the repository.
 
-## Support
+### Support
 
 ![Settings → Support](images/settings-support.png)
 
