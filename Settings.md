@@ -11,6 +11,7 @@ with your own users and projects.
 |---|---|---|
 | [Users](#users) | admin | accounts, project access, who may release items and change catalogs, CAD macro logins |
 | [File storage](#file-storage) | admin | where files live, allowed file types, backups, restore, clearing data |
+| [Recycle bin](#recycle-bin) | admin | deleted items: restore them, delete them for good, how long they wait |
 | [Logs](#logs) | admin | the server's log, day by day |
 | [Numbering](#numbering) | admin | number prefixes, zero padding, the name in record names, rewinding the sequence |
 | [Tags](#tags) | admin | every tag in the database, deleting a tag everywhere |
@@ -121,6 +122,22 @@ Deletes chosen categories of data for good — the whole database or
 projects, materials, manufacturers, clients, processes and the company profile — with
 their files on disk. User accounts and server settings always stay. Meant for starting
 from a clean slate after testing; download a backup first if in doubt.
+
+### Recycle bin
+
+Everything deleted with "Delete completely" waits here, one row per deletion: a folder comes
+with its contents ("with contents: 2"), and each row says who deleted it, when, and when the
+server deletes it for good. **Restore** puts it back exactly as it was — files, history,
+tags, its place in folders and assemblies; **the bin icon** deletes it for good at once, and
+**Empty the bin** does that for everything.
+
+![Settings → Recycle bin: how long items wait, and what is in the bin](images/settings-recycle-bin.png)
+
+#### Days in the bin
+
+How long a deletion waits before the server deletes it for good — 30 by default, checked
+every hour. **0 switches the bin off**: deleting then removes items at once, as before;
+what is already in the bin stays until you empty it or restore it.
 
 ### Logs
 

@@ -38,6 +38,13 @@ Deleting a Folder therefore does take its contents with it, minus anything that 
 somewhere outside it. A Part/Assembly can also be **duplicated**, landing right next to
 the original with its properties copied over.
 
+Deleting goes into the **recycle bin** first: for 30 days (an administrator sets how long)
+the item — with a folder's contents, its files, history and place in the structure — can be
+restored exactly under [Settings → Recycle bin](Settings#recycle-bin). After that the server
+deletes it for good.
+
+![Deleting asks to move the item to the recycle bin](images/using-delete-to-bin.png)
+
 A finished project can be **closed** with one button in the toolbar: it drops out of the
 project selector and the "add item" picker, but nothing else changes — its items stay
 fully searchable through "Whole database", and the same button opens it again.
