@@ -15,6 +15,7 @@ with your own users and projects.
 | [Logs](#logs) | admin | the server's log, day by day |
 | [Numbering](#numbering) | admin | number prefixes, zero padding, the name in record names, rewinding the sequence |
 | [Tags](#tags) | admin | every tag in the database, deleting a tag everywhere |
+| [BOM](#bom) | admin | which optional columns the BOM shows, in the panel and the CSV exports |
 | [Milestones](#milestones) | admin | the stages of an assembly's work in My work, on or off |
 | [Company](#company) | admin | company name and logo for drawing title blocks |
 | [Notifications](#notifications) | everyone | which events reach your bell |
@@ -185,6 +186,16 @@ Every tag used in the database, with how many items carry it. Search them, show 
 the unused ones, and delete a tag — it disappears from every item at once (released ones
 included), from the suggestions and from the Whole database filter. The confirmation says
 how many items it is on.
+
+### BOM
+
+Which optional columns the BOM shows — **material, standard, manufacturer, series/type,
+subtype, order numbers 1 and 2, processes** — ticked on or off. It applies to the BOM in an
+assembly's panel and to both CSV exports (and so to the documentation ZIP). Position, name,
+revision and quantity are always there. All columns are on to start with; a column added in
+a later version shows up until you switch it off.
+
+![Settings → BOM: the optional columns, each on or off](images/settings-bom.png)
 
 ### Milestones
 
