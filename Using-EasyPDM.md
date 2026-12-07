@@ -309,6 +309,20 @@ open it with the arrow. Click an assembly's name to open it.
 
 ![The project view: the project's milestones with due dates, and the progress of its assemblies](images/using-project-milestones.png)
 
+#### In the assembly's panel
+
+An assembly's panel shows the same picture under **Milestones**, below the people working on
+it: the overall bar, the milestones with their percentages, and every entry from My work with
+its milestone, author, time and the lead's review, newest first. It is **read-only** — entries
+are written, reviewed and deleted only in My work.
+
+![An assembly's milestones and My work entries in its panel](images/using-assembly-milestones.png)
+
+With nobody assigned yet, the card says so: the project's lead should assign a responsible
+person in "People working on this assembly", since only someone assigned reports progress.
+
+![The milestones card of an assembly nobody is assigned to](images/using-assembly-nobody-assigned.png)
+
 ### Reviews, deleting an entry and the done tick
 
 You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
