@@ -296,7 +296,8 @@ and one finished and accepted gets a tick. Their names are in the project's main
 Each project has its own list, shown in the project view (click the project at the top of
 the tree) under **Project milestones**: the milestones from Settings, each of which the
 project can switch off (**in project**), and milestones of the project's **own**, added at the
-bottom and ordered with the arrows. Any of them can have a **due date**. This is the list the
+bottom. Drag a row by its handle, as in the BOM, to change the order — an own milestone can go
+between those from Settings. Any of them can have a **due date**. This is the list the
 project's assemblies report on in My work. The project's lead or an administrator changes it;
 everyone else sees it.
 
