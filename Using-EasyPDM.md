@@ -302,8 +302,8 @@ project's assemblies report on in My work. The project's lead or an administrato
 everyone else sees it.
 
 **On in this project**, at the top of the card, switches milestones off for this project alone:
-its assemblies then report one percentage in My work, while other projects keep theirs; the
-list and due dates wait for them to be switched back on. Milestones apply only when they are on
+its assemblies then report one percentage in My work and Assembly progress is hidden, while
+other projects keep theirs; the list and due dates wait for them to be switched back on. Milestones apply only when they are on
 both here and in Settings.
 
 Below it, **Assembly progress** sums the project up: every milestone across the project —
