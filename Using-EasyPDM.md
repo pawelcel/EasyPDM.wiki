@@ -291,6 +291,23 @@ and one finished and accepted gets a tick. Their names are in the project's main
   struck through; click it to bring it back. Anyone assigned to the assembly and the project's
   lead can do both.
 
+#### Milestones of a project
+
+Each project has its own list, shown in the project view (click the project at the top of
+the tree) under **Project milestones**: the milestones from Settings, each of which the
+project can switch off (**in project**), and milestones of the project's **own**, added at the
+bottom and ordered with the arrows. Any of them can have a **due date**. This is the list the
+project's assemblies report on in My work. The project's lead or an administrator changes it;
+everyone else sees it.
+
+Below it, **Assembly progress** sums the project up: every milestone across the project —
+the mean over the assemblies it applies to, how many have it done and accepted, and
+**overdue** in red when its due date has passed before all have — then every assembly with
+its overall progress and milestones. An assembly used inside another one sits below it:
+open it with the arrow. Click an assembly's name to open it.
+
+![The project view: the project's milestones with due dates, and the progress of its assemblies](images/using-project-milestones.png)
+
 ### Reviews, deleting an entry and the done tick
 
 You can delete your **latest** entry only for a while after adding it — 15 minutes by default,
