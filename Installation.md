@@ -17,9 +17,11 @@ No IT knowledge required:
    the latest `EasyPDM_Windows_v<version>.exe`.
 2. Run it — the installation wizard walks you through the rest and leaves a shortcut on
    your desktop.
-3. The only thing it might ask about is whether PostgreSQL (the database EasyPDM stores
-   its data in) is already installed — if not, it points you to where to get it before
-   continuing.
+3. It needs PostgreSQL (the database EasyPDM stores its data in, version 18 recommended)
+   installed first. If it can't find it, it lets you point to it or opens the download
+   page; run the installer again afterwards. On a first install it asks once for the
+   password of PostgreSQL's `postgres` superuser, to create EasyPDM's own database — the
+   password is not stored.
 
 Running the installer on a machine that already has an older EasyPDM **updates it in
 place** rather than installing a second copy beside it: it recognizes the existing
