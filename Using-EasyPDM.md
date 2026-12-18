@@ -200,6 +200,40 @@ is now.
 
 ![The client verification window: a new entry with a comment, an attachment and a result, and the history below — "Needs work", then "Verified" with the client's e-mail attached](images/using-client-verification.png)
 
+### Report a problem
+
+Found a hole in the wrong place, a missing chamfer? Select the Part or Assembly and click
+**Report a problem** in the bar over the list or the project tree. Say what is wrong, add a photo
+or a file if you like, and send it. Anyone signed in can report, whatever the item's status; the
+report keeps the revision the problem was seen in. The CAD add-ons have the same button for the
+open document.
+
+![An item with an unresolved problem: the button in the bar, the mark in the list and the link by the name](images/problem-button.png)
+
+The person holding the item gets a notification, or its author when nobody holds it, and finds the
+report under **My work → Problems to deal with**. They, or an administrator, answer it in the
+item's **Problems** section:
+
+| Answer | Meaning |
+|---|---|
+| **To be fixed** | accepted; it stays unresolved until it is fixed |
+| **Fixed** | done; the item's current revision is noted as the one with the fix |
+| **Reject** | no change needed; a reason is required |
+
+The person who reported it is told of every answer, and can **Withdraw** their own report while it is
+unresolved. Closed reports stay with the item as its history.
+
+![The problems reported on an item](images/problem-list.png)
+
+An item with unresolved problems has a yellow mark in the lists and the project tree, and a link to
+them beside its name. A report never changes the item's status. Releasing an item with unresolved
+problems warns first, and does not stop you:
+
+![The warning before releasing an item with an unresolved problem](images/problem-release-warning.png)
+
+This is for your own team; a client's answer about a released item goes into
+[Client verification](#client-verification).
+
 ### Who's editing — item locking
 
 The creator of a Part/Assembly immediately becomes its owner, and the item is locked —
@@ -271,6 +305,9 @@ along it is, in percent. They load one below the other, and a bar shows how far 
 assembly is.
 
 ![My work as a team member: the assembly's milestones as steps, entries per milestone with the lead's reviews, and the form for a new entry](images/using-my-work.png)
+
+At the top, **Problems to deal with** lists the unresolved [problems](#report-a-problem) on items you
+hold or created; it is not shown while there are none.
 
 ### Milestones
 
