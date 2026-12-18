@@ -36,7 +36,7 @@ exact behavior, and anything version-specific worth knowing:
 - **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon)** — an add-on with an EasyPDM workbench, in its own repository,
   with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
-- **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.43 or later: [installing step by step on its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Installation).
+- **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.60 or later: [installing step by step on its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Installation).
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon) through FreeCAD's Addon Manager.
 The SolidWorks add-in and its compiled macros come from [its releases](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases)
@@ -70,7 +70,7 @@ version of EasyPDM your company runs.
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
 - **SolidCraft** — Upload / Download / Folder / Log in / Log out in the **Plugins** group of the
-  Model ribbon (SolidCraft 0.43 or later; plugin 0.9.1 or later for current SolidCraft), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
+  Model ribbon (SolidCraft 0.60 or later), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
 
 ### Logging in through the browser
 
@@ -233,7 +233,7 @@ in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD-Addo
 
 ## SolidCraft
 
-SolidCraft (0.43 or later) gets **Upload / Download / Folder / Log in / Log out** as buttons in
+SolidCraft (0.60 or later) gets **Upload / Download / Folder / Log in / Log out** as buttons in
 the **Plugins** group of the Model ribbon, through a plugin and the **EasyPDM SolidCraft
 companion**, a small program beside SolidCraft that does the talking to the server (SolidCraft
 plugins have no network access). Installing it, step by step with screenshots:
