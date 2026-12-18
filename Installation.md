@@ -69,7 +69,8 @@ repository — it covers all three install paths in full detail.
 ## First login
 
 Username `admin`, password `admin` — **change this password right after logging in**
-(Settings → Users → find the `admin` account → change password).
+(Settings → Users → find the `admin` account → change password). Until you do, a red banner on
+every page reminds you, with a button that takes you there.
 
 A brand new, empty database also gets one sample project on first startup — something
 to explore instead of a blank slate. A notification points it out and reminds you to

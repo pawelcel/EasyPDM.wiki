@@ -69,8 +69,8 @@ version of EasyPDM your company runs.
   ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks-Addon/images/panel-part.png)
 - **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
   or a ribbon button.
-- **SolidCraft** — Upload / Download / Log in / Log out in the **Plugins** group of the Model
-  ribbon (SolidCraft 0.43 or later; plugin 0.9.1 or later for current SolidCraft), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
+- **SolidCraft** — Upload / Download / Folder / Log in / Log out in the **Plugins** group of the
+  Model ribbon (SolidCraft 0.43 or later; plugin 0.9.1 or later for current SolidCraft), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
 
 ### Logging in through the browser
 
@@ -78,7 +78,8 @@ version of EasyPDM your company runs.
 the browser, where you are logged in (or log in first); EasyPDM shows which program asks and
 the same code, and **Allow** signs the program in. It then holds its own token, listed under
 [Settings → Users](Settings#users) like any macro login and revocable there. Allow only a
-request whose code matches the one your program shows. Upload and Download start the same
+request whose code matches the one your program shows. EasyPDM also shows the address of the
+computer that asked, in red when it is not the computer you approve it on. Upload and Download start the same
 sign-in by themselves when there is no valid login. Servers older than 0.9 do not know this;
 the macros' login with login and password still works for them.
 
@@ -127,7 +128,8 @@ the macros' login with login and password still works for them.
 
 EasyPDM comes with **A3, A2 and A1 landscape sheets** — an ISO 5457 frame with grid
 references (numbers along the top and bottom, letters down the sides) and the same title
-block on each — for **FreeCAD** (TechDraw templates) and **SolidWorks** (sheet formats).
+block on each — for **FreeCAD** (TechDraw templates), **SolidWorks** (sheet formats) and
+**SolidCraft** (drawing templates, see [SolidCraft](#solidcraft)).
 
 ▶️ The whole path from the PDM onto the drawing, shown in FreeCAD: [video 7 of the series](https://youtu.be/ZJiMQNJRsB0).
 
@@ -231,9 +233,15 @@ in the [add-on's documentation](https://github.com/pawelcel/EasyPDM-FreeCAD-Addo
 
 ## SolidCraft
 
-SolidCraft (0.43 or later) gets **Upload / Download / Log in / Log out** as buttons in the
-**Plugins** group of the Model ribbon (up to 0.43 also under Plugins → EasyPDM), through a plugin and the **EasyPDM SolidCraft companion**, a small
-program beside SolidCraft that does the talking to the server (SolidCraft plugins have no network
-access). Installing it, step by step with screenshots: **[its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Installation)**.
+SolidCraft (0.43 or later) gets **Upload / Download / Folder / Log in / Log out** as buttons in
+the **Plugins** group of the Model ribbon, through a plugin and the **EasyPDM SolidCraft
+companion**, a small program beside SolidCraft that does the talking to the server (SolidCraft
+plugins have no network access). Installing it, step by step with screenshots:
+**[its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Installation)**.
 
-![SolidCraft's Model ribbon with EasyPDM's Upload, Download, Log in and Log out in its Plugins group](images/solidcraft-plugins-ribbon.png)
+From SolidCraft 0.66, drawings get the same EasyPDM title block as the FreeCAD and SolidWorks
+sheets: the companion writes A3, A2 and A1 templates, fills the block in on every upload and
+download, and sends the first drawing as the item's PDF, stamped on review and release like the
+others — [Drawings on its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Drawings).
+
+![SolidCraft's Model ribbon with EasyPDM's Upload, Download, Folder, Log in and Log out in its Plugins group](images/solidcraft-plugins-ribbon.png)

@@ -176,7 +176,8 @@ only in the item's properties. Again, only for items created afterwards.
 Sets the number the next item will get — possible only when no
 existing item has that number or a higher one, typically to reclaim the numbers left by
 deleted test items. The line above the field shows the next number and the highest one in
-use.
+use. Items in the [recycle bin](#recycle-bin) count too: they keep their number while they can
+still be restored, so delete them for good there before rewinding past them.
 
 ### Tags
 
