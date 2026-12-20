@@ -1,6 +1,6 @@
 # CAD Integrations
 
-EasyPDM works from inside **SolidWorks**, **Autodesk Inventor**, **FreeCAD** and
+EasyPDM works from inside **SolidWorks**, **FreeCAD** and
 **SolidCraft**. Each adds the same two operations inside the CAD program, with the same
 browser-driven flow (in FreeCAD from an **EasyPDM** menu and toolbar, in SolidWorks from an
 **EasyPDM** tab, see [below](#the-easypdm-menu)):
@@ -30,9 +30,6 @@ exact behavior, and anything version-specific worth knowing:
   panel, the macros it runs and the drawing sheet, in their own repository (moved out of
   EasyPDM after 0.9.0), with [a wiki of its own](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki); the macros are live-tested on
   SolidWorks 2024 and 2026, the add-in on SOLIDWORKS 2024 SP5.
-- **[Autodesk Inventor](https://github.com/pawelcel/EasyPDM/blob/main/EasyPDM.Inventor/README.md)**
-  — live-tested on Inventor 2027.1; no longer developed (there is no Inventor licence to test
-  on any more), kept working against the server.
 - **[FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon)** — an add-on with an EasyPDM workbench, in its own repository,
   with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
@@ -41,9 +38,7 @@ exact behavior, and anything version-specific worth knowing:
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon) through FreeCAD's Addon Manager.
 The SolidWorks add-in and its compiled macros come from [its releases](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases)
 (installing step by step: [its wiki](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki/Installation)), and the SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases) (up to EasyPDM 0.9.0
-both were attached to EasyPDM's releases). The Inventor macros are attached to every
-[EasyPDM release](https://github.com/pawelcel/EasyPDM/releases) — download the ones matching the
-version of EasyPDM your company runs.
+both were attached to EasyPDM's releases).
 
 ## The EasyPDM menu
 
@@ -67,8 +62,6 @@ version of EasyPDM your company runs.
   procedure goes on which button).
 
   ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks-Addon/images/panel-part.png)
-- **Inventor** — the Upload macro's `LoginInBrowser` procedure can be run from Tools → Macros
-  or a ribbon button.
 - **SolidCraft** — Upload / Download / Folder / Report a problem / Log in / Log out in the **Plugins** group of the
   Model ribbon (SolidCraft 0.60 or later), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
 
@@ -97,7 +90,7 @@ the macros' login with login and password still works for them.
   With no browser open the macro falls back to opening one.
 - **Drawings** are matched to their model by the models their views point at, not by file
   name; a drawing of something never uploaded offers to send that model first.
-- **Name, mass and material travel with the document.** SolidWorks and Inventor write the
+- **Name, mass and material travel with the document.** SolidWorks writes the
   item's name into the `EasyPDM_Name` property for title blocks, and both fill in the mass and
   material, which also start the browser's Material field off filled in (a material EasyPDM
   has never seen joins the catalog). FreeCAD computes a part's mass from its volume and the
@@ -109,7 +102,7 @@ the macros' login with login and password still works for them.
 ## Shared behavior worth knowing
 
 - **PDM link tracking**: once a document is uploaded, it remembers which PDM item it belongs
-  to (SolidWorks/Inventor: a custom file property; FreeCAD: its label, the record name with the
+  to (SolidWorks: a custom file property; FreeCAD: its label, the record name with the
   revision; SolidCraft: the design's metadata) — re-running Upload on the same file attaches a
   new version instead of asking again.
 - **STEP/PDF export questions** are always asked *last*, after the macro has confirmed

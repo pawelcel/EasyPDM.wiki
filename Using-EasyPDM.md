@@ -292,7 +292,7 @@ program. **Back to the picture** in the same corner returns to the picture.
   STEP deletes it.
 - **On a weak computer** switch it off under [Settings → Appearance](Settings#appearance);
   the picture stays.
-- **No button?** The item was sent before this existed, from Inventor (no 3D), from SolidWorks before the add-in sent 3D models,
+- **No button?** The item was sent before this existed, from SolidWorks before the add-in sent 3D models,
   or the server refused the file: if an administrator keeps a list of allowed file types
   (Settings → File storage), `.glb` has to be on it.
 

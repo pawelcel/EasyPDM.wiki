@@ -20,7 +20,7 @@ repository (also available in Polish and German).
 - **Tests** — `EasyPDM.Api.Tests`, xUnit + `WebApplicationFactory`, run the whole
   application against a real PostgreSQL instance (a separate schema, reset before every
   test class).
-- **CAD integrations** — `EasyPDM.Inventor/` (VBA macros), and in repositories of their own
+- **CAD integrations** — in repositories of their own:
   the FreeCAD add-on, [pawelcel/EasyPDM-FreeCAD-Addon](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon), the
   SolidWorks macros and add-in, [pawelcel/EasyPDM-SolidWorks-Addon](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon),
   and the SolidCraft plugin (WebAssembly) with its companion (.NET, the network part SolidCraft
@@ -111,7 +111,7 @@ push/PR, Windows/Linux installer builds that actually install and smoke-test the
 on a clean runner, Docker image publishing (`:edge` on every push to `main`, `:latest`
 + `:vX.Y.Z` on a version tag), and `create-release-draft.yml`, which on a version tag
 checks that the version numbers in the repo match the tag, builds both installers,
-attaches the Inventor macro files, extracts release notes from the matching `CHANGELOG.md`
+extracts release notes from the matching `CHANGELOG.md`
 section, and opens a **draft** GitHub Release — publishing is always a deliberate, manual last
 step. `reset-demo-db.yml` resets the public demo's database daily. The FreeCAD, SolidWorks and
 SolidCraft integrations each have their own check and release workflows in their repositories.

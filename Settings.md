@@ -67,7 +67,7 @@ from them when describing items.
 
 #### Logged-in CAD macros
 
-Every macro login (FreeCAD, SolidWorks, Inventor, the EasyPDM
+Every macro login (FreeCAD, SolidWorks, SolidCraft, the EasyPDM
 add-ons and companion — also those signed in through the browser, see
 [CAD Integrations](CAD-Integrations#logging-in-through-the-browser)) gets its own token,
 separate from the browser, valid for a year. The list shows which macro, whose it
