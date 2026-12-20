@@ -24,7 +24,9 @@ repository (also available in Polish and German).
   the FreeCAD add-on, [pawelcel/EasyPDM-FreeCAD-Addon](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon), the
   SolidWorks macros and add-in, [pawelcel/EasyPDM-SolidWorks-Addon](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon),
   and the SolidCraft plugin (WebAssembly) with its companion (.NET, the network part SolidCraft
-  plugins cannot do), [pawelcel/EasyPDM-SolidCraft-Addon](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon) — all talk to the same REST API a browser session uses. See
+  plugins cannot do), [pawelcel/EasyPDM-SolidCraft-Addon](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon),
+  and the MitCad tray program (.NET, through MitCad's local channel and `mitcad-cli`),
+  [pawelcel/EasyPDM-MitCad-Addon](https://github.com/pawelcel/EasyPDM-MitCad-Addon) — all talk to the same REST API a browser session uses. See
   [CAD Integrations](CAD-Integrations).
 
 ## Data model, in brief
@@ -113,5 +115,5 @@ on a clean runner, Docker image publishing (`:edge` on every push to `main`, `:l
 checks that the version numbers in the repo match the tag, builds both installers,
 extracts release notes from the matching `CHANGELOG.md`
 section, and opens a **draft** GitHub Release — publishing is always a deliberate, manual last
-step. `reset-demo-db.yml` resets the public demo's database daily. The FreeCAD, SolidWorks and
-SolidCraft integrations each have their own check and release workflows in their repositories.
+step. `reset-demo-db.yml` resets the public demo's database daily. The FreeCAD, SolidWorks,
+SolidCraft and MitCad integrations each have their own check and release workflows in their repositories.

@@ -1,7 +1,7 @@
 # CAD Integrations
 
-EasyPDM works from inside **SolidWorks**, **FreeCAD** and
-**SolidCraft**. Each adds the same two operations inside the CAD program, with the same
+EasyPDM works from inside **SolidWorks**, **FreeCAD**,
+**SolidCraft** and **MitCad**. Each adds the same two operations inside the CAD program, with the same
 browser-driven flow (in FreeCAD from an **EasyPDM** menu and toolbar, in SolidWorks from an
 **EasyPDM** tab, see [below](#the-easypdm-menu)):
 
@@ -34,11 +34,13 @@ exact behavior, and anything version-specific worth knowing:
   with [a wiki of its own](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/wiki) showing where everything is;
   live-tested on FreeCAD 1.1 with its native Assembly workbench.
 - **[SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon)** — in its own repository: a plugin plus the EasyPDM SolidCraft companion, SolidCraft 0.60 or later: [installing step by step on its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Installation).
+- **[MitCad](https://github.com/pawelcel/EasyPDM-MitCad-Addon)** — in its own repository: a small program with an icon in the system tray, MitCad 0.94 or later: [installing step by step on its wiki](https://github.com/pawelcel/EasyPDM-MitCad-Addon/wiki/Installation).
 
 The FreeCAD add-on comes from [its repository](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon) through FreeCAD's Addon Manager.
 The SolidWorks add-in and its compiled macros come from [its releases](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases)
 (installing step by step: [its wiki](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki/Installation)), and the SolidCraft companion for Windows and Linux from [its releases](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases) (up to EasyPDM 0.9.0
-both were attached to EasyPDM's releases).
+both were attached to EasyPDM's releases), and the MitCad program for Windows and Linux from
+[its releases](https://github.com/pawelcel/EasyPDM-MitCad-Addon/releases).
 
 ## The EasyPDM menu
 
@@ -64,6 +66,9 @@ both were attached to EasyPDM's releases).
   ![SolidWorks with the EasyPDM tab and the document panel in the Task Pane](https://raw.githubusercontent.com/wiki/pawelcel/EasyPDM-SolidWorks-Addon/images/panel-part.png)
 - **SolidCraft** — Upload / Download / Folder / Report a problem / Log in / Log out in the **Plugins** group of the
   Model ribbon (SolidCraft 0.60 or later), see [its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki).
+- **MitCad** — Upload / Download / Report a problem / Folder / Log in in the menu of the EasyPDM icon
+  in the system tray, working on the design open in MitCad (0.94 or later), see
+  [its wiki](https://github.com/pawelcel/EasyPDM-MitCad-Addon/wiki).
 
 ### Logging in through the browser
 
@@ -238,3 +243,15 @@ download, and sends the first drawing as the item's PDF, stamped on review and r
 others — [Drawings on its wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki/Drawings).
 
 ![SolidCraft's Model ribbon with EasyPDM's Upload, Download, Folder, Report a problem, Log in and Log out in its Plugins group](images/solidcraft-plugins-ribbon.png)
+
+## MitCad
+
+MitCad (0.94 or later) has no plugins, so EasyPDM comes as a small program beside it, **EasyPDM for
+MitCad**, with an icon in the system tray: **Upload**, **Download**, **Report a problem**, **Folder…**
+and **Log in…** in its menu work on the design open in MitCad's window. Linked designs go up as items
+of their own with the BOM, and a downloaded assembly names its components after their EasyPDM files.
+EasyPDM's title block on MitCad drawings is not there yet; the first drawing goes up as the item's
+PDF. Installing it, step by step with screenshots:
+**[its wiki](https://github.com/pawelcel/EasyPDM-MitCad-Addon/wiki/Installation)**.
+
+![MitCad with an assembly downloaded from EasyPDM: the components in its tree carry their EasyPDM numbers and revisions](images/mitcad-window.png)

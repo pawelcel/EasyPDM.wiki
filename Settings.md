@@ -67,7 +67,7 @@ from them when describing items.
 
 #### Logged-in CAD macros
 
-Every macro login (FreeCAD, SolidWorks, SolidCraft, the EasyPDM
+Every macro login (FreeCAD, SolidWorks, SolidCraft, MitCad, the EasyPDM
 add-ons and companion — also those signed in through the browser, see
 [CAD Integrations](CAD-Integrations#logging-in-through-the-browser)) gets its own token,
 separate from the browser, valid for a year. The list shows which macro, whose it
@@ -95,8 +95,8 @@ limit in MB (empty = no limit) — a CAD assembly can be allowed 1000 MB while a
 file: CAD macro uploads, attachments, project and client documents. An oversized upload
 is stopped before it is written to disk.
 "Add the types the CAD macros use" fills in what the CAD integrations send (`.fcstd`,
-`.sldprt`, `.sldasm`, `.slddrw`, `.ipt`, `.iam`, `.idw`, `.dwg`, `.sc` for SolidCraft (from
-EasyPDM 0.9.2; add it by hand before), `.step`, `.stp`, `.pdf`, `.png`, and from EasyPDM 26.12.1 `.glb` for the 3D view),
+`.sldprt`, `.sldasm`, `.slddrw`, `.dwg`, `.sc` for SolidCraft (from
+EasyPDM 0.9.2; add it by hand before), `.mitcad` for MitCad (from the release after 26.12.18; add it by hand before), `.step`, `.stp`, `.pdf`, `.png`, and from EasyPDM 26.12.1 `.glb` for the 3D view),
 and the page warns while one of them is missing, as in the screenshot — a list that
 forgets `.png` would quietly break every macro's preview image.
 

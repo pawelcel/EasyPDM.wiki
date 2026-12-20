@@ -25,3 +25,4 @@
 - [FreeCAD add-on wiki](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/wiki)
 - [SolidWorks add-in wiki](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/wiki)
 - [SolidCraft plugin wiki](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/wiki)
+- [MitCad program wiki](https://github.com/pawelcel/EasyPDM-MitCad-Addon/wiki)

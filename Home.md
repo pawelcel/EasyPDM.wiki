@@ -4,7 +4,7 @@ EasyPDM is where your Parts and Assemblies get one, shared order for the whole t
 every item has its own number, revision, status and change history, and assemblies get
 a ready-made bill of materials (BOM). No more `bracket_v3_FINAL_FOR_REAL.SLDPRT` on a
 shared drive and the question "which version is the current one?". Macros, menus and a
-plugin for **SolidWorks**, **FreeCAD** and **SolidCraft** send and
+plugin for **SolidWorks**, **FreeCAD**, **SolidCraft** and **MitCad** send and
 fetch files straight from within the CAD program — everything else (the browser app, material/manufacturer
 catalogs, BOM) works the same regardless of what you design in.
 
@@ -59,7 +59,7 @@ On YouTube, [the whole playlist](https://www.youtube.com/playlist?list=PLe2vSF7-
   statuses/revisions, locking, BOM, client verification, search — the day-to-day browser
   workflow.
 - **[CAD Integrations](CAD-Integrations)** — installing and using the SolidWorks,
-  FreeCAD and SolidCraft integrations, the EasyPDM menus and the drawing sheets.
+  FreeCAD, SolidCraft and MitCad integrations, the EasyPDM menus and the drawing sheets.
 - **[Settings](Settings)** — every option under the gear icon, with screenshots.
 - **[Technical Overview](Technical-Overview)** — architecture, data model, and API, for
   administrators and developers.
@@ -71,7 +71,8 @@ On YouTube, [the whole playlist](https://www.youtube.com/playlist?list=PLe2vSF7-
   for each version; the CAD integrations are released from their own
   repositories: [FreeCAD](https://github.com/pawelcel/EasyPDM-FreeCAD-Addon/releases),
   [SolidWorks](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases),
-  [SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases)
+  [SolidCraft](https://github.com/pawelcel/EasyPDM-SolidCraft-Addon/releases),
+  [MitCad](https://github.com/pawelcel/EasyPDM-MitCad-Addon/releases)
 - [Changelog](https://github.com/pawelcel/EasyPDM/blob/main/CHANGELOG.md)
 
 This wiki is a companion to the documentation shipped in the repository itself (the
