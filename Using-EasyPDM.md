@@ -257,6 +257,23 @@ Further down the panel come the item's attachments — each with its date, size 
 
 ![A part's price with who entered it, its CAD file and other attachments with who uploaded them, where it is used, and its history](images/using-history.png)
 
+#### The history as a graph
+
+In the release after 26.12.20 the History opens as a graph, the newest at the top:
+
+![A part's history as a graph: revisions A to C on a line coloured by status, a problem reported in A that joins the line again where revision B fixed it, a rejected one, and one still open](images/history-graph.png)
+
+- The **line** has the colour of the status in force at the time: blue in progress, amber in review,
+  green released, grey cancelled. A circle with a letter is a new revision, with its comment.
+- One person's **changes** with no longer break than half an hour are one row, with the types of the
+  files added; click it to see each of them.
+- A **[problem](#report-a-problem)** is an orange branch that starts where it was reported. A fixed one
+  joins the line again, a rejected or withdrawn one ends in an empty circle, and an unresolved one
+  runs up to the top.
+
+The two icons in the corner switch between the graph and the plain list of every entry; the browser
+remembers which one you use.
+
 ### The model preview
 
 Above an item's properties sits a preview box with a **2D/3D** switch: 2D shows the PDF

@@ -63,7 +63,7 @@ repository (also available in Polish and German).
   covered.
 - **History** — every item's detail panel shows a full chronological log: creation,
   status changes, revisions with comments, attachments added/removed, lock/release
-  events.
+  events; the app draws it as a graph together with the item's problems, or lists it.
 
 Full detail (state machine transitions, BOM CSV export variants, project-deletion
 semantics, numbering-sequence recovery, etc.) is in `TECHNICAL.md`'s "Data model" and
