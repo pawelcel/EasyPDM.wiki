@@ -259,7 +259,7 @@ Further down the panel come the item's attachments — each with its date, size 
 
 #### The history as a graph
 
-In the release after 26.12.20 the History opens as a graph, the newest at the top:
+From EasyPDM 26.12.21 the History opens as a graph, the newest at the top:
 
 ![A part's history as a graph: revisions A to C on a line coloured by status, a problem reported in A that joins the line again where revision B fixed it, a rejected one, and one still open](images/history-graph.png)
 
