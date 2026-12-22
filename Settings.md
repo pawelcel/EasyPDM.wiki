@@ -253,7 +253,7 @@ Which events reach your bell: items waiting for review, released or sent back to
 revisions, client verification results, being added to or removed from a project, a
 project deleted, your password changed by an administrator, the report after a CAD macro
 run, and — for administrators — low disk space on the file storage and (in the
-release after 26.12.21) an automatic backup made without some files. Each one is a switch
+release after 26.12.21) an automatic backup that failed or was made without some files. Each one is a switch
 of its own, per person.
 
 ### Appearance
