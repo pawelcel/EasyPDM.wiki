@@ -109,7 +109,9 @@ forgets `.png` would quietly break every macro's preview image.
 Upload such a ZIP to replace the current database and files.
 This overwrites everything and cannot be undone. A backup made on another server finds
 its files in this server's storage location and brings its database up to date on the
-spot. "Replace files despite database restore errors" is the escape hatch for a partly
+spot. Files added since the backup go; a file the backup lacks because it could not be
+reached when it was made is kept if the storage still has it, and the page says how many
+files are missing altogether (in the release after 26.12.21). "Replace files despite database restore errors" is the escape hatch for a partly
 broken backup.
 
 #### Automatic backup
@@ -250,7 +252,8 @@ Every user has these; Language has an administrator part.
 Which events reach your bell: items waiting for review, released or sent back to work, new
 revisions, client verification results, being added to or removed from a project, a
 project deleted, your password changed by an administrator, the report after a CAD macro
-run, and — for administrators — low disk space on the file storage. Each one is a switch
+run, and — for administrators — low disk space on the file storage and (in the
+release after 26.12.21) an automatic backup made without some files. Each one is a switch
 of its own, per person.
 
 ### Appearance
