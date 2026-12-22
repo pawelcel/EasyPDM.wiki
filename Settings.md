@@ -86,6 +86,13 @@ The folder on the server where attachments and CAD
 files are kept, with how many files and how much space. "Change location" moves it; you
 choose whether the existing files are moved along or stay where they are.
 
+The folder may be on a network disk. From the release after 26.12.22, a disconnected disk
+is recognised: EasyPDM keeps a small file named `.easypdm-storage` in it, and
+while the server does not see that file it accepts no uploads and makes no backups, and this
+page says the storage is not available. It goes on by itself once the disk is back. Do not
+delete the file. If you replaced the storage with an empty disk on purpose, put an empty file
+of that name in it.
+
 #### Allowed file types
 
 With an empty list the server accepts every file, as it always
