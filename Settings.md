@@ -129,7 +129,9 @@ from a clean slate after testing; download a backup first if in doubt.
 Everything deleted with "Delete completely" waits here, one row per deletion: a folder comes
 with its contents ("with contents: 2"), and each row says who deleted it, when, and when the
 server deletes it for good. **Restore** puts it back exactly as it was — files, history,
-tags, its place in folders and assemblies; **the bin icon** deletes it for good at once, and
+tags, its place in folders and assemblies (in the release after 26.12.21, not in an assembly
+that was reviewed or released without it since: that BOM is approved as it is, and the page
+says so); **the bin icon** deletes it for good at once, and
 **Empty the bin** does that for everything.
 
 ![Settings → Recycle bin: how long items wait, and what is in the bin](images/settings-recycle-bin.png)
