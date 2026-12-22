@@ -147,8 +147,8 @@ language too (see [Settings → Language](Settings#language)).
 ### Status and revisions
 
 Parts/Assemblies move through four statuses: **in progress → under review → released**,
-plus **→ cancelled** from released (for an item that turns out not to be needed; in the release after
-26.12.21 the confirmation lists the released assemblies it is in, which stay released). In
+plus **→ cancelled** from released (for an item that turns out not to be needed; since
+26.12.22 the confirmation lists the released assemblies it is in, which stay released). In
 "in progress" everything can be edited; outside of it, the name and properties are
 locked and the item has no owner. Going back from "released" or "cancelled" to
 "in progress" bumps the revision by one letter (A → B → C…) with a comment on what

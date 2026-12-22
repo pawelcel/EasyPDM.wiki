@@ -111,7 +111,7 @@ This overwrites everything and cannot be undone. A backup made on another server
 its files in this server's storage location and brings its database up to date on the
 spot. Files added since the backup go; a file the backup lacks because it could not be
 reached when it was made is kept if the storage still has it, and the page says how many
-files are missing altogether (in the release after 26.12.21). "Replace files despite database restore errors" is the escape hatch for a partly
+files are missing altogether (since 26.12.22). "Replace files despite database restore errors" is the escape hatch for a partly
 broken backup.
 
 #### Automatic backup
@@ -131,7 +131,7 @@ from a clean slate after testing; download a backup first if in doubt.
 Everything deleted with "Delete completely" waits here, one row per deletion: a folder comes
 with its contents ("with contents: 2"), and each row says who deleted it, when, and when the
 server deletes it for good. **Restore** puts it back exactly as it was — files, history,
-tags, its place in folders and assemblies (in the release after 26.12.21, not in an assembly
+tags, its place in folders and assemblies (since 26.12.22, not in an assembly
 that was reviewed or released without it since: that BOM is approved as it is, and the page
 says so); **the bin icon** deletes it for good at once, and
 **Empty the bin** does that for everything.
@@ -252,8 +252,8 @@ Every user has these; Language has an administrator part.
 Which events reach your bell: items waiting for review, released or sent back to work, new
 revisions, client verification results, being added to or removed from a project, a
 project deleted, your password changed by an administrator, the report after a CAD macro
-run, and — for administrators — low disk space on the file storage and (in the
-release after 26.12.21) an automatic backup that failed or was made without some files. Each one is a switch
+run, and — for administrators — low disk space on the file storage and (since
+26.12.22) an automatic backup that failed or was made without some files. Each one is a switch
 of its own, per person.
 
 ### Appearance
