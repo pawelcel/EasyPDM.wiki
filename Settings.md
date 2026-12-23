@@ -128,6 +128,11 @@ everything stays as it was and the page shows them; "Restore despite database er
 hatch for a partly broken backup. While the database is being restored, other people's requests
 are refused with a message (all from the release after 26.12.23).
 
+A stored file that is damaged is not handed out (from the release after 26.12.23): a download says
+so, and the documentation ZIP lists it in `DAMAGED FILES.txt` instead of packing it. To repair it,
+upload the original again. When the item is locked by its status, put the good file from an older
+backup back in the storage under the same name.
+
 A backup made by an older version can be restored on a newer one. Up to 26.12.23 that could fail
 with database errors: install the version that made the backup, restore there, then update.
 
