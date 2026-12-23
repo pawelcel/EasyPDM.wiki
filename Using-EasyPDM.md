@@ -421,6 +421,12 @@ with a "+N" count. **Cancel** stops the rest of the transfer after the file alre
 way; whatever has gone through stays, and the notifications get a report of how far it got.
 It works the same from every CAD program, in both directions.
 
+From the release after 26.12.23, the row in progress slowly fills during an upload as its file
+arrives. An item is sent as several files (the CAD file, STEP, the 3D view, a picture), and
+the row fills for each of them.
+
+![The transfer panel during an upload: the row of the file on its way is partly filled](images/transfer-progress.png)
+
 ### Downloadable documentation
 
 From a Project, Assembly, or Part you can download the complete set of attached files
