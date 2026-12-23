@@ -121,7 +121,9 @@ reached when it was made is kept if the storage still has it, and the page says 
 files are missing altogether (since 26.12.22). The storage needs room for the
 backup's files that differ from the ones already there; when it does not have it, the restore
 stops and nothing is changed. A restore cut short later, for example by a power failure, is
-finished when the program starts again (both from the release after 26.12.23). "Replace files despite database restore errors" is the escape hatch for a partly
+finished when the program starts again. A file that was already damaged when the backup was made
+(listed in it in `damaged-files.txt`) does not replace a good one in the storage, and the page
+names the files that are damaged after the restore (all from the release after 26.12.23). "Replace files despite database restore errors" is the escape hatch for a partly
 broken backup.
 
 #### Automatic backup
@@ -263,7 +265,7 @@ Which events reach your bell: items waiting for review, released or sent back to
 revisions, client verification results, being added to or removed from a project, a
 project deleted, your password changed by an administrator, the report after a CAD macro
 run, and — for administrators — low disk space on the file storage and (since
-26.12.22) an automatic backup that failed or was made without some files. Each one is a switch
+26.12.22) an automatic backup that failed, was made without some files or has damaged ones. Each one is a switch
 of its own, per person.
 
 ### Appearance
