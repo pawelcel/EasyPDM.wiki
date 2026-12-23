@@ -126,9 +126,9 @@ finished when the program starts again. A file that was already damaged when the
 names the files that are damaged after the restore. If restoring the database reports errors,
 everything stays as it was and the page shows them; "Restore despite database errors" is the escape
 hatch for a partly broken backup. While the database is being restored, other people's requests
-are refused with a message (all from the release after 26.12.23).
+are refused with a message (all since 26.12.24).
 
-A stored file that is damaged is not handed out (from the release after 26.12.23): a download says
+A stored file that is damaged is not handed out (since 26.12.24): a download says
 so, and the documentation ZIP lists it in `DAMAGED FILES.txt` instead of packing it. To repair it,
 upload the original again. When the item is locked by its status, put the good file from an older
 backup back in the storage under the same name.

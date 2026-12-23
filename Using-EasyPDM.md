@@ -421,7 +421,7 @@ with a "+N" count. **Cancel** stops the rest of the transfer after the file alre
 way; whatever has gone through stays, and the notifications get a report of how far it got.
 It works the same from every CAD program, in both directions.
 
-From the release after 26.12.23, the row in progress slowly fills during an upload as its file
+From version 26.12.24, the row in progress slowly fills during an upload as its file
 arrives. An item is sent as several files (the CAD file, STEP, the 3D view, a picture), and
 the row fills for each of them.
 
@@ -488,7 +488,7 @@ Settings → Notifications.
 
 ### On a phone
 
-From the release after 26.12.23 EasyPDM fits a phone screen: open the same address in the phone's browser.
+From version 26.12.24 EasyPDM fits a phone screen: open the same address in the phone's browser.
 
 - The button at the top left opens the menu, with the language and **Log out** at the bottom.
 - A list and the details are two screens. Tap an item to open it; **Back to list** or the phone's own Back returns to the same place in the list.
