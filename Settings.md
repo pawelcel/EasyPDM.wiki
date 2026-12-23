@@ -123,8 +123,13 @@ backup's files that differ from the ones already there; when it does not have it
 stops and nothing is changed. A restore cut short later, for example by a power failure, is
 finished when the program starts again. A file that was already damaged when the backup was made
 (listed in it in `damaged-files.txt`) does not replace a good one in the storage, and the page
-names the files that are damaged after the restore (all from the release after 26.12.23). "Replace files despite database restore errors" is the escape hatch for a partly
-broken backup.
+names the files that are damaged after the restore. If restoring the database reports errors,
+everything stays as it was and the page shows them; "Restore despite database errors" is the escape
+hatch for a partly broken backup. While the database is being restored, other people's requests
+are refused with a message (all from the release after 26.12.23).
+
+A backup made by an older version can be restored on a newer one. Up to 26.12.23 that could fail
+with database errors: install the version that made the backup, restore there, then update.
 
 #### Automatic backup
 
