@@ -118,7 +118,10 @@ This overwrites everything and cannot be undone. A backup made on another server
 its files in this server's storage location and brings its database up to date on the
 spot. Files added since the backup go; a file the backup lacks because it could not be
 reached when it was made is kept if the storage still has it, and the page says how many
-files are missing altogether (since 26.12.22). "Replace files despite database restore errors" is the escape hatch for a partly
+files are missing altogether (since 26.12.22). The storage needs room for the
+backup's files that differ from the ones already there; when it does not have it, the restore
+stops and nothing is changed. A restore cut short later, for example by a power failure, is
+finished when the program starts again (both from the release after 26.12.23). "Replace files despite database restore errors" is the escape hatch for a partly
 broken backup.
 
 #### Automatic backup
