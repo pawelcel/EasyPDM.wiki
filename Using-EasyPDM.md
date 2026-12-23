@@ -486,6 +486,16 @@ Settings → Notifications.
 
 ![The notifications list under the bell icon](images/using-notifications.png)
 
+### On a phone
+
+From the release after 26.12.23 EasyPDM fits a phone screen: open the same address in the phone's browser.
+
+- The button at the top left opens the menu, with the language and **Log out** at the bottom.
+- A list and the details are two screens. Tap an item to open it; **Back to list** or the phone's own Back returns to the same place in the list.
+- In the whole database the filters are behind the **Filters** button. A wide table, such as the BOM, scrolls sideways.
+
+![EasyPDM on a phone: the menu, a project's structure and the details of an item](images/phone.png)
+
 ### Accounts and access
 
 Two roles: **administrator** (full access, all projects, account/server settings) and
