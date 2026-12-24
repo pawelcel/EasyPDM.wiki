@@ -8,7 +8,7 @@ search.
 - [Projects](#projects) — [Projects and structure](#projects-and-structure) · [Order documents and who runs the project](#order-documents-and-who-runs-the-project) · [People in the company and who works on an assembly](#people-in-the-company-and-who-works-on-an-assembly)
 - [Items](#items) — [Parts and Assemblies — kinds and properties](#parts-and-assemblies--kinds-and-properties) · [Processes](#processes) · [Documentation in several languages](#documentation-in-several-languages) · [Status and revisions](#status-and-revisions) · [Client verification](#client-verification) · [Who's editing — item locking](#whos-editing--item-locking) · [Bill of materials (BOM)](#bill-of-materials-bom) · [The model preview](#the-model-preview)
 - [My work](#my-work) — [Milestones](#milestones) · [Reviews and the done tick](#reviews-deleting-an-entry-and-the-done-tick) · [Folding](#folding-assemblies)
-- [Working with CAD and documentation](#working-with-cad-and-documentation) — [Watching an upload or a download](#watching-an-upload-or-a-download) · [Downloadable documentation](#downloadable-documentation)
+- [Working with CAD and documentation](#working-with-cad-and-documentation) — [The name of a new item](#the-name-of-a-new-item) · [Watching an upload or a download](#watching-an-upload-or-a-download) · [Downloadable documentation](#downloadable-documentation)
 - [Catalogs and search](#catalogs-and-search) — [Materials, Manufacturers and Clients](#materials-manufacturers-and-clients) · [Search and the whole database](#search-and-the-whole-database)
 - [Notifications and accounts](#notifications-and-accounts) — [Notifications](#notifications) · [Accounts and access](#accounts-and-access)
 
@@ -410,6 +410,15 @@ remembers what you folded.
 ![My work with the project's assemblies folded to one line each](images/using-my-work-folded.png)
 
 ## Working with CAD and documentation
+
+### The name of a new item
+
+An upload of a new part or assembly opens the form for its item, with a name already proposed:
+the file's name, or the CAD program's default. From version 26.12.26, saving it unchanged asks
+whether to keep that name, because once the CAD file is attached the item can no longer be
+renamed. **Change the name** goes back to the field.
+
+![The question whether to keep the proposed name](images/keep-name.png)
 
 ### Watching an upload or a download
 
