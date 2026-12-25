@@ -510,5 +510,5 @@ From version 26.12.24 EasyPDM fits a phone screen: open the same address in the 
 Two roles: **administrator** (full access, all projects, account/server settings) and
 **user** (only assigned projects). Every account has a first and last name — they go into
 the drawing title block. Everyone manages their own interface language
-(Polish/English/German), theme and notifications; the full list of options is on the
+(Polish/English/German, French from the release after 26.12.27), theme and notifications; the full list of options is on the
 [Settings](Settings) page.

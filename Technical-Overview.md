@@ -12,7 +12,7 @@ repository (also available in Polish and German).
   own `wwwroot/`. A custom file logger writes daily-rotated logs (30-day retention),
   visible in the app under Settings → Logs.
 - **Frontend** — React 19 + Vite + TypeScript + Tailwind v4 + shadcn/ui, built into
-  `EasyPDM.Api/wwwroot/`. Fully translated (Polish/English/German), light/dark theme.
+  `EasyPDM.Api/wwwroot/`. Fully translated (Polish/English/German, French from the release after 26.12.27), light/dark theme.
 - **Database** — PostgreSQL. `db/schema.sql` holds the full schema from scratch;
   `db/migrations/` holds the incremental migrations for an existing database. Migrations
   are embedded in the program and applied automatically on every startup — no manual
