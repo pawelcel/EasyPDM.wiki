@@ -139,7 +139,11 @@ with database errors: install the version that made the backup, restore there, t
 #### Automatic backup
 
 Daily, weekly (pick the day) or monthly (pick the day of the month),
-at a chosen time, keeping the last *N* backups.
+at a chosen time, keeping the last *N* backups. The time is the server's own; in Docker that is
+UTC unless `PDM_TIMEZONE` is set in `.env` (from the release after 26.12.26).
+
+A backup missed because the server was off is made when it is on again, also on another day
+(from the release after 26.12.26; earlier only on the same day).
 
 #### Danger zone
 
