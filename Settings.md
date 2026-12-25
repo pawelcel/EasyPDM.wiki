@@ -43,9 +43,14 @@ older account without them is marked in yellow until someone fills them in. Each
   assigned below);
 - the **pencil** — edit name, e-mail and login;
 - the **key** — set a new password (it signs the person out of their other sessions and
-  CAD macros);
+  CAD macros). From version 26.12.27 you confirm it with your own password;
 - the **bin** — delete the account. The last administrator can be neither deleted nor
   demoted, so the server always keeps one.
+
+**Your own password** (from version 26.12.27): every user changes it with the key next to
+"Log out", on a phone in the menu. It asks for the current password and for the new one twice.
+
+![Changing your own password](images/change-password.png)
 
 #### Project access
 
@@ -140,10 +145,10 @@ with database errors: install the version that made the backup, restore there, t
 
 Daily, weekly (pick the day) or monthly (pick the day of the month),
 at a chosen time, keeping the last *N* backups. The time is the server's own; in Docker that is
-UTC unless `PDM_TIMEZONE` is set in `.env` (from the release after 26.12.26).
+UTC unless `PDM_TIMEZONE` is set in `.env` (from version 26.12.27).
 
 A backup missed because the server was off is made when it is on again, also on another day
-(from the release after 26.12.26; earlier only on the same day).
+(from version 26.12.27; earlier only on the same day).
 
 #### Danger zone
 
