@@ -305,7 +305,7 @@ Both are remembered in this browser only, so each computer can have its own.
 
 #### Interface language
 
-English, Polish, German or French (from the release after 26.12.27) for the application itself, remembered
+English, Polish, German or French (since 26.12.28) for the application itself, remembered
 in this browser. Everyone chooses their own. (Messages coming from the server are in
 English whatever you pick.)
 
